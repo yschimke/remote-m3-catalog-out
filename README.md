@@ -46,7 +46,7 @@ customising the live render are two ends of one workflow.
 | Library | `androidx.compose.remote:remote-creation-compose`<br>`androidx.compose.remote:foundation` |
 | Renderer | compose-preview 2.108.0 |
 | Schema | `design-parity-catalog/v1` |
-| Generated | 2026-12-02 |
+| Generated | 2026-12-03 |
 
 ## Components by group
 

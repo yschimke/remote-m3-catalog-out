@@ -5,7 +5,7 @@
         "height": 120,
         "contentDescription": "",
         "profiles": 2048,
-        "byteLength": 522
+        "byteLength": 574
     },
     "operations": [
         {
@@ -37,6 +37,18 @@
                     "visibility": "VISIBLE",
                     "list": [
                         {
+                            "type": "ComponentValue",
+                            "valueId": 42,
+                            "componentValueType": "WIDTH",
+                            "componentId": -3
+                        },
+                        {
+                            "type": "ComponentValue",
+                            "valueId": 43,
+                            "componentValueType": "HEIGHT",
+                            "componentId": -3
+                        },
+                        {
                             "$tags": [
                                 "MODIFIER"
                             ],
@@ -65,10 +77,28 @@
                                     "dimensionModifierType": "FILL"
                                 },
                                 {
+                                    "topStart": [
+                                        52.0,
+                                        52.0
+                                    ],
+                                    "topEnd": [
+                                        52.0,
+                                        52.0
+                                    ],
+                                    "bottomStart": [
+                                        52.0,
+                                        52.0
+                                    ],
+                                    "bottomEnd": [
+                                        52.0,
+                                        52.0
+                                    ],
                                     "$tags": [
                                         "MODIFIER"
                                     ],
-                                    "type": "DrawContentOperation"
+                                    "type": "RoundedClipRectModifierOperation",
+                                    "width": 0.0,
+                                    "height": 0.0
                                 }
                             ]
                         },
@@ -76,8 +106,115 @@
                             "$tags": [
                                 "LAYOUT_COMPONENT"
                             ],
-                            "type": "BOX",
+                            "type": "CANVAS",
                             "id": -5,
+                            "x": 0.0,
+                            "y": 0.0,
+                            "width": 0.0,
+                            "height": 0.0,
+                            "visibility": "VISIBLE",
+                            "list": [
+                                {
+                                    "type": "ComponentValue",
+                                    "valueId": 44,
+                                    "componentValueType": "WIDTH",
+                                    "componentId": -5
+                                },
+                                {
+                                    "type": "ComponentValue",
+                                    "valueId": 45,
+                                    "componentValueType": "HEIGHT",
+                                    "componentId": -5
+                                },
+                                {
+                                    "type": "TextData",
+                                    "textId": 46,
+                                    "text": "wght"
+                                },
+                                {
+                                    "type": "PaintData",
+                                    "paintBundle": {
+                                        "type": "PaintBundle",
+                                        "operations": [
+                                            "{type=Color, color=0xff000000}",
+                                            "{type=StrokeWidth, width={type=Value, value=0.0}}",
+                                            "{type=StrokeCap, cap=0}",
+                                            "{type=StrokeJoin, strokeJoin=0}",
+                                            "{type=Style, style=0}",
+                                            "{type=TextSize, size={type=Value, value=12.0}}",
+                                            "{type=FontFamily, fontFamily=0}",
+                                            "{type=FontWeight, weight=400.0}",
+                                            "{type=TypeFace, italic=false}",
+                                            "{type=ClearColorFilter}",
+                                            "{type=BlendMode, mode=SRC_OVER}",
+                                            "{type=FilterBitmap, enabled=true}",
+                                            "{type=LinearGradient, colors=[Ljava.lang.String;@1a4013, stops=[], startX={type=Value, value=0.0}, startY={type=Value, value=0.0}, endX={type=Value, value=0.0}, endY={type=Variable, id=45}, tileMode=0}"
+                                        ]
+                                    }
+                                },
+                                {
+                                    "left": [
+                                        0.0,
+                                        0.0
+                                    ],
+                                    "top": [
+                                        0.0,
+                                        0.0
+                                    ],
+                                    "right": [
+                                        "@44",
+                                        "@44"
+                                    ],
+                                    "bottom": [
+                                        "@45",
+                                        "@45"
+                                    ],
+                                    "type": "DrawRect"
+                                },
+                                {
+                                    "$tags": [
+                                        "MODIFIER"
+                                    ],
+                                    "type": "ComponentModifiers",
+                                    "modifiers": [
+                                        {
+                                            "$tags": [
+                                                "MODIFIER"
+                                            ],
+                                            "type": "WidthModifierOperation",
+                                            "width": [
+                                                1.0,
+                                                1.0
+                                            ],
+                                            "dimensionModifierType": "FILL"
+                                        },
+                                        {
+                                            "$tags": [
+                                                "MODIFIER"
+                                            ],
+                                            "type": "HeightModifierOperation",
+                                            "height": [
+                                                1.0,
+                                                1.0
+                                            ],
+                                            "dimensionModifierType": "FILL"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "paddingLeft": 0.0,
+                            "paddingRight": 0.0,
+                            "paddingTop": 0.0,
+                            "paddingBottom": 0.0,
+                            "verticalPositioning": "NONE",
+                            "horizontalPositioning": "NONE"
+                        },
+                        {
+                            "$tags": [
+                                "LAYOUT_COMPONENT"
+                            ],
+                            "type": "BOX",
+                            "id": -7,
                             "x": 0.0,
                             "y": 0.0,
                             "width": 0.0,
@@ -129,7 +266,7 @@
                                         "LAYOUT_COMPONENT"
                                     ],
                                     "type": "BOX",
-                                    "id": -7,
+                                    "id": -9,
                                     "x": 0.0,
                                     "y": 0.0,
                                     "width": 0.0,
@@ -138,22 +275,22 @@
                                     "list": [
                                         {
                                             "type": "TextData",
-                                            "textId": 46,
+                                            "textId": 47,
                                             "text": "Gradient"
                                         },
                                         {
                                             "type": "TextData",
-                                            "textId": 47,
+                                            "textId": 48,
                                             "text": "google:Roboto Flex"
                                         },
                                         {
                                             "type": "TextData",
-                                            "textId": 48,
+                                            "textId": 49,
                                             "text": "wdth"
                                         },
                                         {
                                             "type": "TextData",
-                                            "textId": 49,
+                                            "textId": 50,
                                             "text": "pnum"
                                         },
                                         {
@@ -191,7 +328,7 @@
                                                 "LAYOUT_COMPONENT"
                                             ],
                                             "type": "TEXT_LAYOUT",
-                                            "id": -9,
+                                            "id": -11,
                                             "x": 0.0,
                                             "y": 0.0,
                                             "width": 0.0,
@@ -210,7 +347,7 @@
                                             "paddingRight": 0.0,
                                             "paddingTop": 0.0,
                                             "paddingBottom": 0.0,
-                                            "textId": 46,
+                                            "textId": 47,
                                             "flags": 0,
                                             "color": "0xffffffff",
                                             "fontSize": [
@@ -219,7 +356,7 @@
                                             ],
                                             "fontStyle": 0,
                                             "fontWeight": 450.0,
-                                            "fontFamilyId": 47,
+                                            "fontFamilyId": 48,
                                             "textAlign": 5,
                                             "overflow": 1,
                                             "maxLines": 2147483647

@@ -16607,6 +16607,428 @@
         ]
       }
     ],
+    "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320": [
+      {
+        "source": "figma",
+        "status": "warn",
+        "findings": [
+          {
+            "kind": "i18n",
+            "severity": "warn",
+            "message": "\"MMMMM MMMMM MMMMM\" risks truncation when localized: ≈252dp expanded vs 150dp available.",
+            "detail": {
+              "label": "MMMMM MMMMM MMMMM",
+              "availableWidth": "150",
+              "estimatedWidth": "140",
+              "expansionFactor": "1.8",
+              "estimatedExpandedWidth": "252"
+            },
+            "anchors": [
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 152,
+                  "y": 63,
+                  "width": 150,
+                  "height": 71
+                },
+                "label": "MMMMM MMMMM MMMMM"
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "spacing: candidate resolved no spacing tokens; compliance not evaluated (3 spec tokens)",
+            "detail": {
+              "token": "spacing.*",
+              "unverified": "true",
+              "specCount": "3"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 192,
+                  "height": 59
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "colors.label has no Material-role mapping; unverified (spec #210F48)",
+            "detail": {
+              "token": "colors.label",
+              "expected": "#210F48",
+              "unmapped": "true"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 192,
+                  "height": 59
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "typography.label has no Material-role mapping; unverified (spec {\"fontFamily\":\"Roboto Flex\",\"fontSize\":15,\"fontWeight\":500,\"lineHeight\":18,\"letterSpacing\":0.4000000059604645})",
+            "detail": {
+              "token": "typography.label",
+              "expected": "{\"fontFamily\":\"Roboto Flex\",\"fontSize\":15,\"fontWeight\":500,\"lineHeight\":18,\"letterSpacing\":0.4000000059604645}",
+              "unmapped": "true"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 192,
+                  "height": 59
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "pairing",
+            "severity": "info",
+            "message": "reference renders with Swap icon (24)=71422:44887, Swap icon (32)=71422:45115, Swap icon (36)=71422:45068, Text=MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM — component property defaults the variant name does not state",
+            "detail": {
+              "properties": "[{\"name\":\"Swap icon (24)\",\"type\":\"instance-swap\",\"value\":\"71422:44887\"},{\"name\":\"Swap icon (32)\",\"type\":\"instance-swap\",\"value\":\"71422:45115\"},{\"name\":\"Swap icon (36)\",\"type\":\"instance-swap\",\"value\":\"71422:45068\"},{\"name\":\"Text\",\"type\":\"text\",\"value\":\"MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM\"}]"
+            }
+          },
+          {
+            "kind": "visual",
+            "severity": "warn",
+            "message": "default: reference 454×140 vs candidate 454×200; compared over their 454×140 overlap, 30.0% of the frame uncovered",
+            "detail": {
+              "key": "default",
+              "dw": "0",
+              "dh": "-60",
+              "borderPixels": "27240",
+              "contentPixels": "17300"
+            }
+          },
+          {
+            "kind": "visual",
+            "severity": "warn",
+            "message": "default: 20.0% of aligned pixels are opaque in the reference but transparent in the candidate",
+            "detail": {
+              "key": "default",
+              "alphaLossRatio": "0.199591",
+              "alphaLossPixels": "12686",
+              "alphaComparedPixels": "63560"
+            }
+          },
+          {
+            "kind": "visual",
+            "severity": "warn",
+            "message": "default: 49.1% of pixels differ from reference",
+            "detail": {
+              "key": "default",
+              "score": "0.490529",
+              "diffPixels": "44540"
+            }
+          }
+        ]
+      }
+    ],
+    "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/EdgeButtonPreviews.kt#EdgeButtonRemote": [
+      {
+        "source": "figma",
+        "status": "warn",
+        "findings": [
+          {
+            "kind": "i18n",
+            "severity": "warn",
+            "message": "\"MMMMM MMMMM MMMMM\" risks truncation when localized: ≈252dp expanded vs 150dp available.",
+            "detail": {
+              "label": "MMMMM MMMMM MMMMM",
+              "availableWidth": "150",
+              "estimatedWidth": "140",
+              "expansionFactor": "1.8",
+              "estimatedExpandedWidth": "252"
+            },
+            "anchors": [
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 152,
+                  "y": 63,
+                  "width": 150,
+                  "height": 71
+                },
+                "label": "MMMMM MMMMM MMMMM"
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "spacing: candidate resolved no spacing tokens; compliance not evaluated (3 spec tokens)",
+            "detail": {
+              "token": "spacing.*",
+              "unverified": "true",
+              "specCount": "3"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 192,
+                  "height": 59
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "colors.label has no Material-role mapping; unverified (spec #210F48)",
+            "detail": {
+              "token": "colors.label",
+              "expected": "#210F48",
+              "unmapped": "true"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 192,
+                  "height": 59
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "typography.label has no Material-role mapping; unverified (spec {\"fontFamily\":\"Roboto Flex\",\"fontSize\":15,\"fontWeight\":500,\"lineHeight\":18,\"letterSpacing\":0.4000000059604645})",
+            "detail": {
+              "token": "typography.label",
+              "expected": "{\"fontFamily\":\"Roboto Flex\",\"fontSize\":15,\"fontWeight\":500,\"lineHeight\":18,\"letterSpacing\":0.4000000059604645}",
+              "unmapped": "true"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 192,
+                  "height": 59
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "pairing",
+            "severity": "info",
+            "message": "reference renders with Swap icon (24)=71422:44887, Swap icon (32)=71422:45115, Swap icon (36)=71422:45068, Text=MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM — component property defaults the variant name does not state",
+            "detail": {
+              "properties": "[{\"name\":\"Swap icon (24)\",\"type\":\"instance-swap\",\"value\":\"71422:44887\"},{\"name\":\"Swap icon (32)\",\"type\":\"instance-swap\",\"value\":\"71422:45115\"},{\"name\":\"Swap icon (36)\",\"type\":\"instance-swap\",\"value\":\"71422:45068\"},{\"name\":\"Text\",\"type\":\"text\",\"value\":\"MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM\"}]"
+            }
+          },
+          {
+            "kind": "visual",
+            "severity": "warn",
+            "message": "default: reference 454×140 vs candidate 454×200; compared over their 454×140 overlap, 30.0% of the frame uncovered",
+            "detail": {
+              "key": "default",
+              "dw": "0",
+              "dh": "-60",
+              "borderPixels": "27240",
+              "contentPixels": "17300"
+            }
+          },
+          {
+            "kind": "visual",
+            "severity": "warn",
+            "message": "default: 20.0% of aligned pixels are opaque in the reference but transparent in the candidate",
+            "detail": {
+              "key": "default",
+              "alphaLossRatio": "0.199591",
+              "alphaLossPixels": "12686",
+              "alphaComparedPixels": "63560"
+            }
+          },
+          {
+            "kind": "visual",
+            "severity": "warn",
+            "message": "default: 49.1% of pixels differ from reference",
+            "detail": {
+              "key": "default",
+              "score": "0.490529",
+              "diffPixels": "44540"
+            }
+          }
+        ]
+      }
+    ],
+    "ee.schimke.wearm3catalog.remote.LinearProgressPreviewsKt.LinearProgressRemote_width=227dp,height=100dp,dpi=320": [
+      {
+        "source": "figma",
+        "status": "warn",
+        "findings": [
+          {
+            "kind": "semantic",
+            "severity": "warn",
+            "message": "candidate exposes no accessibility roles",
+            "detail": {
+              "node": "tree",
+              "field": "role"
+            }
+          },
+          {
+            "kind": "semantic",
+            "severity": "warn",
+            "message": "candidate exposes no accessible labels",
+            "detail": {
+              "node": "tree",
+              "field": "label"
+            }
+          },
+          {
+            "kind": "visual",
+            "severity": "info",
+            "message": "default: reference and candidate differ slightly in size (292×20 vs 292×24); compared over their overlap",
+            "detail": {
+              "key": "default",
+              "dw": "0",
+              "dh": "-4",
+              "borderPixels": "1168",
+              "contentPixels": "2870"
+            }
+          },
+          {
+            "kind": "visual",
+            "severity": "warn",
+            "message": "default: 57.6% of pixels differ from reference",
+            "detail": {
+              "key": "default",
+              "score": "0.576199",
+              "diffPixels": "4038"
+            }
+          }
+        ]
+      }
+    ],
+    "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/LinearProgressPreviews.kt#LinearProgressRemote": [
+      {
+        "source": "figma",
+        "status": "warn",
+        "findings": [
+          {
+            "kind": "semantic",
+            "severity": "warn",
+            "message": "candidate exposes no accessibility roles",
+            "detail": {
+              "node": "tree",
+              "field": "role"
+            }
+          },
+          {
+            "kind": "semantic",
+            "severity": "warn",
+            "message": "candidate exposes no accessible labels",
+            "detail": {
+              "node": "tree",
+              "field": "label"
+            }
+          },
+          {
+            "kind": "visual",
+            "severity": "info",
+            "message": "default: reference and candidate differ slightly in size (292×20 vs 292×24); compared over their overlap",
+            "detail": {
+              "key": "default",
+              "dw": "0",
+              "dh": "-4",
+              "borderPixels": "1168",
+              "contentPixels": "2870"
+            }
+          },
+          {
+            "kind": "visual",
+            "severity": "warn",
+            "message": "default: 57.6% of pixels differ from reference",
+            "detail": {
+              "key": "default",
+              "score": "0.576199",
+              "diffPixels": "4038"
+            }
+          }
+        ]
+      }
+    ],
     "ee.schimke.wearm3catalog.remote.ListHeaderPreviewsKt.ListHeaderRemote_width=227dp,height=100dp,dpi=320": [
       {
         "source": "figma",
@@ -19437,6 +19859,1854 @@
         ]
       }
     ],
+    "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.CheckboxRowRemote_width=227dp,height=100dp,dpi=320": [
+      {
+        "source": "figma",
+        "status": "warn",
+        "findings": [
+          {
+            "kind": "i18n",
+            "severity": "warn",
+            "message": "\"Primary\" risks truncation when localized: ≈116dp expanded vs 114dp available.",
+            "detail": {
+              "label": "Primary",
+              "availableWidth": "114",
+              "estimatedWidth": "58",
+              "expansionFactor": "2",
+              "estimatedExpandedWidth": "116"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 46,
+                  "y": 8,
+                  "width": 82,
+                  "height": 18
+                },
+                "label": "Primary"
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 83,
+                  "y": 67,
+                  "width": 114,
+                  "height": 35
+                },
+                "label": "Primary"
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "spacing.paddingStart: candidate resolved no value; unverified (spec 14)",
+            "detail": {
+              "token": "spacing.paddingStart",
+              "expected": "14",
+              "unverified": "true"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 172,
+                  "height": 52
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "spacing.paddingEnd: candidate resolved no value; unverified (spec 14)",
+            "detail": {
+              "token": "spacing.paddingEnd",
+              "expected": "14",
+              "unverified": "true"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 172,
+                  "height": 52
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "radius: candidate resolved no radius tokens; compliance not evaluated (1 spec token)",
+            "detail": {
+              "token": "radius.*",
+              "unverified": "true",
+              "specCount": "1"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 172,
+                  "height": 52
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "colors.container has no Material-role mapping; unverified (spec #4D3D76)",
+            "detail": {
+              "token": "colors.container",
+              "expected": "#4D3D76",
+              "unmapped": "true"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 172,
+                  "height": 52
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "colors.label has no Material-role mapping; unverified (spec #F6EDFF)",
+            "detail": {
+              "token": "colors.label",
+              "expected": "#F6EDFF",
+              "unmapped": "true"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 172,
+                  "height": 52
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "typography.label has no Material-role mapping; unverified (spec {\"fontFamily\":\"Roboto Flex\",\"fontSize\":15,\"fontWeight\":500,\"lineHeight\":18,\"letterSpacing\":0.4000000059604645})",
+            "detail": {
+              "token": "typography.label",
+              "expected": "{\"fontFamily\":\"Roboto Flex\",\"fontSize\":15,\"fontWeight\":500,\"lineHeight\":18,\"letterSpacing\":0.4000000059604645}",
+              "unmapped": "true"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 172,
+                  "height": 52
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "pairing",
+            "severity": "info",
+            "message": "reference renders with Icon=true, Primary label (1-3 lines)=Primary, Secondary label=true, Secondary label (1-2 lines)=Secondary, Swap icon (26)=71422:45279, Swap toggle icon (24)=71422:44890, Task Check=true — component property defaults the variant name does not state",
+            "detail": {
+              "properties": "[{\"name\":\"Icon\",\"type\":\"boolean\",\"value\":\"true\"},{\"name\":\"Primary label (1-3 lines)\",\"type\":\"text\",\"value\":\"Primary\"},{\"name\":\"Secondary label\",\"type\":\"boolean\",\"value\":\"true\"},{\"name\":\"Secondary label (1-2 lines)\",\"type\":\"text\",\"value\":\"Secondary\"},{\"name\":\"Swap icon (26)\",\"type\":\"instance-swap\",\"value\":\"71422:45279\"},{\"name\":\"Swap toggle icon (24)\",\"type\":\"instance-swap\",\"value\":\"71422:44890\"},{\"name\":\"Task Check\",\"type\":\"boolean\",\"value\":\"true\"}]"
+            }
+          },
+          {
+            "kind": "layout",
+            "severity": "warn",
+            "message": "layout \"Primary\": offset (15, -17), size Δ(39, 5) vs candidate",
+            "detail": {
+              "label": "Primary",
+              "dx": "15",
+              "dy": "-17",
+              "dw": "39",
+              "dh": "5"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 46,
+                  "y": 8,
+                  "width": 82,
+                  "height": 18
+                },
+                "label": "Primary"
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 83,
+                  "y": 67,
+                  "width": 114,
+                  "height": 35
+                },
+                "label": "Primary"
+              }
+            ]
+          },
+          {
+            "kind": "layout",
+            "severity": "warn",
+            "message": "layout \"Secondary\": offset (15, -11), size Δ(30, 5) vs candidate",
+            "detail": {
+              "label": "Secondary",
+              "dx": "15",
+              "dy": "-11",
+              "dw": "30",
+              "dh": "5"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 46,
+                  "y": 28,
+                  "width": 82,
+                  "height": 16
+                },
+                "label": "Secondary"
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 83,
+                  "y": 104,
+                  "width": 137,
+                  "height": 30
+                },
+                "label": "Secondary"
+              }
+            ]
+          },
+          {
+            "kind": "visual",
+            "severity": "warn",
+            "message": "default: 8.0% of pixels differ from reference",
+            "detail": {
+              "key": "default",
+              "score": "0.080417",
+              "diffPixels": "2877"
+            }
+          }
+        ]
+      }
+    ],
+    "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/SelectionPreviews.kt#CheckboxRowRemote": [
+      {
+        "source": "figma",
+        "status": "warn",
+        "findings": [
+          {
+            "kind": "i18n",
+            "severity": "warn",
+            "message": "\"Primary\" risks truncation when localized: ≈116dp expanded vs 114dp available.",
+            "detail": {
+              "label": "Primary",
+              "availableWidth": "114",
+              "estimatedWidth": "58",
+              "expansionFactor": "2",
+              "estimatedExpandedWidth": "116"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 46,
+                  "y": 8,
+                  "width": 82,
+                  "height": 18
+                },
+                "label": "Primary"
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 83,
+                  "y": 67,
+                  "width": 114,
+                  "height": 35
+                },
+                "label": "Primary"
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "spacing.paddingStart: candidate resolved no value; unverified (spec 14)",
+            "detail": {
+              "token": "spacing.paddingStart",
+              "expected": "14",
+              "unverified": "true"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 172,
+                  "height": 52
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "spacing.paddingEnd: candidate resolved no value; unverified (spec 14)",
+            "detail": {
+              "token": "spacing.paddingEnd",
+              "expected": "14",
+              "unverified": "true"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 172,
+                  "height": 52
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "radius: candidate resolved no radius tokens; compliance not evaluated (1 spec token)",
+            "detail": {
+              "token": "radius.*",
+              "unverified": "true",
+              "specCount": "1"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 172,
+                  "height": 52
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "colors.container has no Material-role mapping; unverified (spec #4D3D76)",
+            "detail": {
+              "token": "colors.container",
+              "expected": "#4D3D76",
+              "unmapped": "true"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 172,
+                  "height": 52
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "colors.label has no Material-role mapping; unverified (spec #F6EDFF)",
+            "detail": {
+              "token": "colors.label",
+              "expected": "#F6EDFF",
+              "unmapped": "true"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 172,
+                  "height": 52
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "typography.label has no Material-role mapping; unverified (spec {\"fontFamily\":\"Roboto Flex\",\"fontSize\":15,\"fontWeight\":500,\"lineHeight\":18,\"letterSpacing\":0.4000000059604645})",
+            "detail": {
+              "token": "typography.label",
+              "expected": "{\"fontFamily\":\"Roboto Flex\",\"fontSize\":15,\"fontWeight\":500,\"lineHeight\":18,\"letterSpacing\":0.4000000059604645}",
+              "unmapped": "true"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 172,
+                  "height": 52
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "pairing",
+            "severity": "info",
+            "message": "reference renders with Icon=true, Primary label (1-3 lines)=Primary, Secondary label=true, Secondary label (1-2 lines)=Secondary, Swap icon (26)=71422:45279, Swap toggle icon (24)=71422:44890, Task Check=true — component property defaults the variant name does not state",
+            "detail": {
+              "properties": "[{\"name\":\"Icon\",\"type\":\"boolean\",\"value\":\"true\"},{\"name\":\"Primary label (1-3 lines)\",\"type\":\"text\",\"value\":\"Primary\"},{\"name\":\"Secondary label\",\"type\":\"boolean\",\"value\":\"true\"},{\"name\":\"Secondary label (1-2 lines)\",\"type\":\"text\",\"value\":\"Secondary\"},{\"name\":\"Swap icon (26)\",\"type\":\"instance-swap\",\"value\":\"71422:45279\"},{\"name\":\"Swap toggle icon (24)\",\"type\":\"instance-swap\",\"value\":\"71422:44890\"},{\"name\":\"Task Check\",\"type\":\"boolean\",\"value\":\"true\"}]"
+            }
+          },
+          {
+            "kind": "layout",
+            "severity": "warn",
+            "message": "layout \"Primary\": offset (15, -17), size Δ(39, 5) vs candidate",
+            "detail": {
+              "label": "Primary",
+              "dx": "15",
+              "dy": "-17",
+              "dw": "39",
+              "dh": "5"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 46,
+                  "y": 8,
+                  "width": 82,
+                  "height": 18
+                },
+                "label": "Primary"
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 83,
+                  "y": 67,
+                  "width": 114,
+                  "height": 35
+                },
+                "label": "Primary"
+              }
+            ]
+          },
+          {
+            "kind": "layout",
+            "severity": "warn",
+            "message": "layout \"Secondary\": offset (15, -11), size Δ(30, 5) vs candidate",
+            "detail": {
+              "label": "Secondary",
+              "dx": "15",
+              "dy": "-11",
+              "dw": "30",
+              "dh": "5"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 46,
+                  "y": 28,
+                  "width": 82,
+                  "height": 16
+                },
+                "label": "Secondary"
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 83,
+                  "y": 104,
+                  "width": 137,
+                  "height": 30
+                },
+                "label": "Secondary"
+              }
+            ]
+          },
+          {
+            "kind": "visual",
+            "severity": "warn",
+            "message": "default: 8.0% of pixels differ from reference",
+            "detail": {
+              "key": "default",
+              "score": "0.080417",
+              "diffPixels": "2877"
+            }
+          }
+        ]
+      }
+    ],
+    "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.RadioRowRemote_width=227dp,height=100dp,dpi=320": [
+      {
+        "source": "figma",
+        "status": "warn",
+        "findings": [
+          {
+            "kind": "i18n",
+            "severity": "warn",
+            "message": "\"Primary\" risks truncation when localized: ≈116dp expanded vs 114dp available.",
+            "detail": {
+              "label": "Primary",
+              "availableWidth": "114",
+              "estimatedWidth": "58",
+              "expansionFactor": "2",
+              "estimatedExpandedWidth": "116"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 46,
+                  "y": 8,
+                  "width": 82,
+                  "height": 18
+                },
+                "label": "Primary"
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 83,
+                  "y": 67,
+                  "width": 114,
+                  "height": 35
+                },
+                "label": "Primary"
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "spacing.paddingStart: candidate resolved no value; unverified (spec 14)",
+            "detail": {
+              "token": "spacing.paddingStart",
+              "expected": "14",
+              "unverified": "true"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 172,
+                  "height": 52
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "spacing.paddingEnd: candidate resolved no value; unverified (spec 14)",
+            "detail": {
+              "token": "spacing.paddingEnd",
+              "expected": "14",
+              "unverified": "true"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 172,
+                  "height": 52
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "radius: candidate resolved no radius tokens; compliance not evaluated (1 spec token)",
+            "detail": {
+              "token": "radius.*",
+              "unverified": "true",
+              "specCount": "1"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 172,
+                  "height": 52
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "colors.container has no Material-role mapping; unverified (spec #4D3D76)",
+            "detail": {
+              "token": "colors.container",
+              "expected": "#4D3D76",
+              "unmapped": "true"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 172,
+                  "height": 52
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "colors.label has no Material-role mapping; unverified (spec #F6EDFF)",
+            "detail": {
+              "token": "colors.label",
+              "expected": "#F6EDFF",
+              "unmapped": "true"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 172,
+                  "height": 52
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "typography.label has no Material-role mapping; unverified (spec {\"fontFamily\":\"Roboto Flex\",\"fontSize\":15,\"fontWeight\":500,\"lineHeight\":18,\"letterSpacing\":0.4000000059604645})",
+            "detail": {
+              "token": "typography.label",
+              "expected": "{\"fontFamily\":\"Roboto Flex\",\"fontSize\":15,\"fontWeight\":500,\"lineHeight\":18,\"letterSpacing\":0.4000000059604645}",
+              "unmapped": "true"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 172,
+                  "height": 52
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "pairing",
+            "severity": "info",
+            "message": "reference renders with Icon=true, Primary label (1-3 lines)=Primary, Secondary label=true, Secondary label (1-2 lines)=Secondary, Swap icon (26)=71422:45279, Swap toggle icon (24)=71422:44890, Task Check=true — component property defaults the variant name does not state",
+            "detail": {
+              "properties": "[{\"name\":\"Icon\",\"type\":\"boolean\",\"value\":\"true\"},{\"name\":\"Primary label (1-3 lines)\",\"type\":\"text\",\"value\":\"Primary\"},{\"name\":\"Secondary label\",\"type\":\"boolean\",\"value\":\"true\"},{\"name\":\"Secondary label (1-2 lines)\",\"type\":\"text\",\"value\":\"Secondary\"},{\"name\":\"Swap icon (26)\",\"type\":\"instance-swap\",\"value\":\"71422:45279\"},{\"name\":\"Swap toggle icon (24)\",\"type\":\"instance-swap\",\"value\":\"71422:44890\"},{\"name\":\"Task Check\",\"type\":\"boolean\",\"value\":\"true\"}]"
+            }
+          },
+          {
+            "kind": "layout",
+            "severity": "warn",
+            "message": "layout \"Primary\": offset (15, -17), size Δ(39, 5) vs candidate",
+            "detail": {
+              "label": "Primary",
+              "dx": "15",
+              "dy": "-17",
+              "dw": "39",
+              "dh": "5"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 46,
+                  "y": 8,
+                  "width": 82,
+                  "height": 18
+                },
+                "label": "Primary"
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 83,
+                  "y": 67,
+                  "width": 114,
+                  "height": 35
+                },
+                "label": "Primary"
+              }
+            ]
+          },
+          {
+            "kind": "layout",
+            "severity": "warn",
+            "message": "layout \"Secondary\": offset (15, -11), size Δ(30, 5) vs candidate",
+            "detail": {
+              "label": "Secondary",
+              "dx": "15",
+              "dy": "-11",
+              "dw": "30",
+              "dh": "5"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 46,
+                  "y": 28,
+                  "width": 82,
+                  "height": 16
+                },
+                "label": "Secondary"
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 83,
+                  "y": 104,
+                  "width": 137,
+                  "height": 30
+                },
+                "label": "Secondary"
+              }
+            ]
+          },
+          {
+            "kind": "visual",
+            "severity": "warn",
+            "message": "default: 6.6% of pixels differ from reference",
+            "detail": {
+              "key": "default",
+              "score": "0.066134",
+              "diffPixels": "2366"
+            }
+          }
+        ]
+      }
+    ],
+    "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/SelectionPreviews.kt#RadioRowRemote": [
+      {
+        "source": "figma",
+        "status": "warn",
+        "findings": [
+          {
+            "kind": "i18n",
+            "severity": "warn",
+            "message": "\"Primary\" risks truncation when localized: ≈116dp expanded vs 114dp available.",
+            "detail": {
+              "label": "Primary",
+              "availableWidth": "114",
+              "estimatedWidth": "58",
+              "expansionFactor": "2",
+              "estimatedExpandedWidth": "116"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 46,
+                  "y": 8,
+                  "width": 82,
+                  "height": 18
+                },
+                "label": "Primary"
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 83,
+                  "y": 67,
+                  "width": 114,
+                  "height": 35
+                },
+                "label": "Primary"
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "spacing.paddingStart: candidate resolved no value; unverified (spec 14)",
+            "detail": {
+              "token": "spacing.paddingStart",
+              "expected": "14",
+              "unverified": "true"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 172,
+                  "height": 52
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "spacing.paddingEnd: candidate resolved no value; unverified (spec 14)",
+            "detail": {
+              "token": "spacing.paddingEnd",
+              "expected": "14",
+              "unverified": "true"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 172,
+                  "height": 52
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "radius: candidate resolved no radius tokens; compliance not evaluated (1 spec token)",
+            "detail": {
+              "token": "radius.*",
+              "unverified": "true",
+              "specCount": "1"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 172,
+                  "height": 52
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "colors.container has no Material-role mapping; unverified (spec #4D3D76)",
+            "detail": {
+              "token": "colors.container",
+              "expected": "#4D3D76",
+              "unmapped": "true"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 172,
+                  "height": 52
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "colors.label has no Material-role mapping; unverified (spec #F6EDFF)",
+            "detail": {
+              "token": "colors.label",
+              "expected": "#F6EDFF",
+              "unmapped": "true"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 172,
+                  "height": 52
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "typography.label has no Material-role mapping; unverified (spec {\"fontFamily\":\"Roboto Flex\",\"fontSize\":15,\"fontWeight\":500,\"lineHeight\":18,\"letterSpacing\":0.4000000059604645})",
+            "detail": {
+              "token": "typography.label",
+              "expected": "{\"fontFamily\":\"Roboto Flex\",\"fontSize\":15,\"fontWeight\":500,\"lineHeight\":18,\"letterSpacing\":0.4000000059604645}",
+              "unmapped": "true"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 172,
+                  "height": 52
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "pairing",
+            "severity": "info",
+            "message": "reference renders with Icon=true, Primary label (1-3 lines)=Primary, Secondary label=true, Secondary label (1-2 lines)=Secondary, Swap icon (26)=71422:45279, Swap toggle icon (24)=71422:44890, Task Check=true — component property defaults the variant name does not state",
+            "detail": {
+              "properties": "[{\"name\":\"Icon\",\"type\":\"boolean\",\"value\":\"true\"},{\"name\":\"Primary label (1-3 lines)\",\"type\":\"text\",\"value\":\"Primary\"},{\"name\":\"Secondary label\",\"type\":\"boolean\",\"value\":\"true\"},{\"name\":\"Secondary label (1-2 lines)\",\"type\":\"text\",\"value\":\"Secondary\"},{\"name\":\"Swap icon (26)\",\"type\":\"instance-swap\",\"value\":\"71422:45279\"},{\"name\":\"Swap toggle icon (24)\",\"type\":\"instance-swap\",\"value\":\"71422:44890\"},{\"name\":\"Task Check\",\"type\":\"boolean\",\"value\":\"true\"}]"
+            }
+          },
+          {
+            "kind": "layout",
+            "severity": "warn",
+            "message": "layout \"Primary\": offset (15, -17), size Δ(39, 5) vs candidate",
+            "detail": {
+              "label": "Primary",
+              "dx": "15",
+              "dy": "-17",
+              "dw": "39",
+              "dh": "5"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 46,
+                  "y": 8,
+                  "width": 82,
+                  "height": 18
+                },
+                "label": "Primary"
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 83,
+                  "y": 67,
+                  "width": 114,
+                  "height": 35
+                },
+                "label": "Primary"
+              }
+            ]
+          },
+          {
+            "kind": "layout",
+            "severity": "warn",
+            "message": "layout \"Secondary\": offset (15, -11), size Δ(30, 5) vs candidate",
+            "detail": {
+              "label": "Secondary",
+              "dx": "15",
+              "dy": "-11",
+              "dw": "30",
+              "dh": "5"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 46,
+                  "y": 28,
+                  "width": 82,
+                  "height": 16
+                },
+                "label": "Secondary"
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 83,
+                  "y": 104,
+                  "width": 137,
+                  "height": 30
+                },
+                "label": "Secondary"
+              }
+            ]
+          },
+          {
+            "kind": "visual",
+            "severity": "warn",
+            "message": "default: 6.6% of pixels differ from reference",
+            "detail": {
+              "key": "default",
+              "score": "0.066134",
+              "diffPixels": "2366"
+            }
+          }
+        ]
+      }
+    ],
+    "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.SwitchRowRemote_width=227dp,height=100dp,dpi=320": [
+      {
+        "source": "figma",
+        "status": "warn",
+        "findings": [
+          {
+            "kind": "i18n",
+            "severity": "warn",
+            "message": "\"Primary\" risks truncation when localized: ≈116dp expanded vs 114dp available.",
+            "detail": {
+              "label": "Primary",
+              "availableWidth": "114",
+              "estimatedWidth": "58",
+              "expansionFactor": "2",
+              "estimatedExpandedWidth": "116"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 46,
+                  "y": 8,
+                  "width": 74,
+                  "height": 18
+                },
+                "label": "Primary"
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 83,
+                  "y": 67,
+                  "width": 114,
+                  "height": 35
+                },
+                "label": "Primary"
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "spacing.paddingStart: candidate resolved no value; unverified (spec 14)",
+            "detail": {
+              "token": "spacing.paddingStart",
+              "expected": "14",
+              "unverified": "true"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 172,
+                  "height": 52
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "spacing.paddingEnd: candidate resolved no value; unverified (spec 14)",
+            "detail": {
+              "token": "spacing.paddingEnd",
+              "expected": "14",
+              "unverified": "true"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 172,
+                  "height": 52
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "radius: candidate resolved no radius tokens; compliance not evaluated (1 spec token)",
+            "detail": {
+              "token": "radius.*",
+              "unverified": "true",
+              "specCount": "1"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 172,
+                  "height": 52
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "colors.container has no Material-role mapping; unverified (spec #4D3D76)",
+            "detail": {
+              "token": "colors.container",
+              "expected": "#4D3D76",
+              "unmapped": "true"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 172,
+                  "height": 52
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "colors.label has no Material-role mapping; unverified (spec #F6EDFF)",
+            "detail": {
+              "token": "colors.label",
+              "expected": "#F6EDFF",
+              "unmapped": "true"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 172,
+                  "height": 52
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "typography.label has no Material-role mapping; unverified (spec {\"fontFamily\":\"Roboto Flex\",\"fontSize\":15,\"fontWeight\":500,\"lineHeight\":18,\"letterSpacing\":0.4000000059604645})",
+            "detail": {
+              "token": "typography.label",
+              "expected": "{\"fontFamily\":\"Roboto Flex\",\"fontSize\":15,\"fontWeight\":500,\"lineHeight\":18,\"letterSpacing\":0.4000000059604645}",
+              "unmapped": "true"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 172,
+                  "height": 52
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "pairing",
+            "severity": "info",
+            "message": "reference renders with Icon=true, Primary label (1-3 lines)=Primary, Secondary label=true, Secondary label (1-2 lines)=Secondary, Swap icon (26)=71422:45279, Swap toggle icon (24)=71422:44890, Task Check=true — component property defaults the variant name does not state",
+            "detail": {
+              "properties": "[{\"name\":\"Icon\",\"type\":\"boolean\",\"value\":\"true\"},{\"name\":\"Primary label (1-3 lines)\",\"type\":\"text\",\"value\":\"Primary\"},{\"name\":\"Secondary label\",\"type\":\"boolean\",\"value\":\"true\"},{\"name\":\"Secondary label (1-2 lines)\",\"type\":\"text\",\"value\":\"Secondary\"},{\"name\":\"Swap icon (26)\",\"type\":\"instance-swap\",\"value\":\"71422:45279\"},{\"name\":\"Swap toggle icon (24)\",\"type\":\"instance-swap\",\"value\":\"71422:44890\"},{\"name\":\"Task Check\",\"type\":\"boolean\",\"value\":\"true\"}]"
+            }
+          },
+          {
+            "kind": "layout",
+            "severity": "warn",
+            "message": "layout \"Primary\": offset (15, -17), size Δ(31, 5) vs candidate",
+            "detail": {
+              "label": "Primary",
+              "dx": "15",
+              "dy": "-17",
+              "dw": "31",
+              "dh": "5"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 46,
+                  "y": 8,
+                  "width": 74,
+                  "height": 18
+                },
+                "label": "Primary"
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 83,
+                  "y": 67,
+                  "width": 114,
+                  "height": 35
+                },
+                "label": "Primary"
+              }
+            ]
+          },
+          {
+            "kind": "layout",
+            "severity": "warn",
+            "message": "layout \"Secondary\": offset (15, -11), size Δ(22, 5) vs candidate",
+            "detail": {
+              "label": "Secondary",
+              "dx": "15",
+              "dy": "-11",
+              "dw": "22",
+              "dh": "5"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 46,
+                  "y": 28,
+                  "width": 74,
+                  "height": 16
+                },
+                "label": "Secondary"
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 83,
+                  "y": 104,
+                  "width": 137,
+                  "height": 30
+                },
+                "label": "Secondary"
+              }
+            ]
+          },
+          {
+            "kind": "visual",
+            "severity": "warn",
+            "message": "default: 8.6% of pixels differ from reference",
+            "detail": {
+              "key": "default",
+              "score": "0.086175",
+              "diffPixels": "3083"
+            }
+          }
+        ]
+      }
+    ],
+    "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/SelectionPreviews.kt#SwitchRowRemote": [
+      {
+        "source": "figma",
+        "status": "warn",
+        "findings": [
+          {
+            "kind": "i18n",
+            "severity": "warn",
+            "message": "\"Primary\" risks truncation when localized: ≈116dp expanded vs 114dp available.",
+            "detail": {
+              "label": "Primary",
+              "availableWidth": "114",
+              "estimatedWidth": "58",
+              "expansionFactor": "2",
+              "estimatedExpandedWidth": "116"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 46,
+                  "y": 8,
+                  "width": 74,
+                  "height": 18
+                },
+                "label": "Primary"
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 83,
+                  "y": 67,
+                  "width": 114,
+                  "height": 35
+                },
+                "label": "Primary"
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "spacing.paddingStart: candidate resolved no value; unverified (spec 14)",
+            "detail": {
+              "token": "spacing.paddingStart",
+              "expected": "14",
+              "unverified": "true"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 172,
+                  "height": 52
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "spacing.paddingEnd: candidate resolved no value; unverified (spec 14)",
+            "detail": {
+              "token": "spacing.paddingEnd",
+              "expected": "14",
+              "unverified": "true"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 172,
+                  "height": 52
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "radius: candidate resolved no radius tokens; compliance not evaluated (1 spec token)",
+            "detail": {
+              "token": "radius.*",
+              "unverified": "true",
+              "specCount": "1"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 172,
+                  "height": 52
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "colors.container has no Material-role mapping; unverified (spec #4D3D76)",
+            "detail": {
+              "token": "colors.container",
+              "expected": "#4D3D76",
+              "unmapped": "true"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 172,
+                  "height": 52
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "colors.label has no Material-role mapping; unverified (spec #F6EDFF)",
+            "detail": {
+              "token": "colors.label",
+              "expected": "#F6EDFF",
+              "unmapped": "true"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 172,
+                  "height": 52
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token",
+            "severity": "info",
+            "message": "typography.label has no Material-role mapping; unverified (spec {\"fontFamily\":\"Roboto Flex\",\"fontSize\":15,\"fontWeight\":500,\"lineHeight\":18,\"letterSpacing\":0.4000000059604645})",
+            "detail": {
+              "token": "typography.label",
+              "expected": "{\"fontFamily\":\"Roboto Flex\",\"fontSize\":15,\"fontWeight\":500,\"lineHeight\":18,\"letterSpacing\":0.4000000059604645}",
+              "unmapped": "true"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 172,
+                  "height": 52
+                }
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 454,
+                  "height": 200
+                }
+              }
+            ]
+          },
+          {
+            "kind": "pairing",
+            "severity": "info",
+            "message": "reference renders with Icon=true, Primary label (1-3 lines)=Primary, Secondary label=true, Secondary label (1-2 lines)=Secondary, Swap icon (26)=71422:45279, Swap toggle icon (24)=71422:44890, Task Check=true — component property defaults the variant name does not state",
+            "detail": {
+              "properties": "[{\"name\":\"Icon\",\"type\":\"boolean\",\"value\":\"true\"},{\"name\":\"Primary label (1-3 lines)\",\"type\":\"text\",\"value\":\"Primary\"},{\"name\":\"Secondary label\",\"type\":\"boolean\",\"value\":\"true\"},{\"name\":\"Secondary label (1-2 lines)\",\"type\":\"text\",\"value\":\"Secondary\"},{\"name\":\"Swap icon (26)\",\"type\":\"instance-swap\",\"value\":\"71422:45279\"},{\"name\":\"Swap toggle icon (24)\",\"type\":\"instance-swap\",\"value\":\"71422:44890\"},{\"name\":\"Task Check\",\"type\":\"boolean\",\"value\":\"true\"}]"
+            }
+          },
+          {
+            "kind": "layout",
+            "severity": "warn",
+            "message": "layout \"Primary\": offset (15, -17), size Δ(31, 5) vs candidate",
+            "detail": {
+              "label": "Primary",
+              "dx": "15",
+              "dy": "-17",
+              "dw": "31",
+              "dh": "5"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 46,
+                  "y": 8,
+                  "width": 74,
+                  "height": 18
+                },
+                "label": "Primary"
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 83,
+                  "y": 67,
+                  "width": 114,
+                  "height": 35
+                },
+                "label": "Primary"
+              }
+            ]
+          },
+          {
+            "kind": "layout",
+            "severity": "warn",
+            "message": "layout \"Secondary\": offset (15, -11), size Δ(22, 5) vs candidate",
+            "detail": {
+              "label": "Secondary",
+              "dx": "15",
+              "dy": "-11",
+              "dw": "22",
+              "dh": "5"
+            },
+            "anchors": [
+              {
+                "side": "reference",
+                "bounds": {
+                  "x": 46,
+                  "y": 28,
+                  "width": 74,
+                  "height": 16
+                },
+                "label": "Secondary"
+              },
+              {
+                "side": "actual",
+                "bounds": {
+                  "x": 83,
+                  "y": 104,
+                  "width": 137,
+                  "height": 30
+                },
+                "label": "Secondary"
+              }
+            ]
+          },
+          {
+            "kind": "visual",
+            "severity": "warn",
+            "message": "default: 8.6% of pixels differ from reference",
+            "detail": {
+              "key": "default",
+              "score": "0.086175",
+              "diffPixels": "3083"
+            }
+          }
+        ]
+      }
+    ],
     "ee.schimke.wearm3catalog.remote.ShapePreviewsKt.MaterialShapesRemote_width=227dp,height=100dp,dpi=320": [
       {
         "source": "figma",
@@ -21277,2276 +23547,6 @@
         ]
       }
     ],
-    "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320": [
-      {
-        "source": "figma",
-        "status": "warn",
-        "findings": [
-          {
-            "kind": "i18n",
-            "severity": "warn",
-            "message": "\"MMMMM MMMMM MMMMM\" risks truncation when localized: ≈252dp expanded vs 150dp available.",
-            "detail": {
-              "label": "MMMMM MMMMM MMMMM",
-              "availableWidth": "150",
-              "estimatedWidth": "140",
-              "expansionFactor": "1.8",
-              "estimatedExpandedWidth": "252"
-            },
-            "anchors": [
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 152,
-                  "y": 63,
-                  "width": 150,
-                  "height": 71
-                },
-                "label": "MMMMM MMMMM MMMMM"
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "spacing: candidate resolved no spacing tokens; compliance not evaluated (3 spec tokens)",
-            "detail": {
-              "token": "spacing.*",
-              "unverified": "true",
-              "specCount": "3"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 192,
-                  "height": 59
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "colors.label has no Material-role mapping; unverified (spec #210F48)",
-            "detail": {
-              "token": "colors.label",
-              "expected": "#210F48",
-              "unmapped": "true"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 192,
-                  "height": 59
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "typography.label has no Material-role mapping; unverified (spec {\"fontFamily\":\"Roboto Flex\",\"fontSize\":15,\"fontWeight\":500,\"lineHeight\":18,\"letterSpacing\":0.4000000059604645})",
-            "detail": {
-              "token": "typography.label",
-              "expected": "{\"fontFamily\":\"Roboto Flex\",\"fontSize\":15,\"fontWeight\":500,\"lineHeight\":18,\"letterSpacing\":0.4000000059604645}",
-              "unmapped": "true"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 192,
-                  "height": 59
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "pairing",
-            "severity": "info",
-            "message": "reference renders with Swap icon (24)=71422:44887, Swap icon (32)=71422:45115, Swap icon (36)=71422:45068, Text=MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM — component property defaults the variant name does not state",
-            "detail": {
-              "properties": "[{\"name\":\"Swap icon (24)\",\"type\":\"instance-swap\",\"value\":\"71422:44887\"},{\"name\":\"Swap icon (32)\",\"type\":\"instance-swap\",\"value\":\"71422:45115\"},{\"name\":\"Swap icon (36)\",\"type\":\"instance-swap\",\"value\":\"71422:45068\"},{\"name\":\"Text\",\"type\":\"text\",\"value\":\"MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM\"}]"
-            }
-          },
-          {
-            "kind": "visual",
-            "severity": "warn",
-            "message": "default: reference 454×140 vs candidate 454×200; compared over their 454×140 overlap, 30.0% of the frame uncovered",
-            "detail": {
-              "key": "default",
-              "dw": "0",
-              "dh": "-60",
-              "borderPixels": "27240",
-              "contentPixels": "17300"
-            }
-          },
-          {
-            "kind": "visual",
-            "severity": "warn",
-            "message": "default: 20.0% of aligned pixels are opaque in the reference but transparent in the candidate",
-            "detail": {
-              "key": "default",
-              "alphaLossRatio": "0.199591",
-              "alphaLossPixels": "12686",
-              "alphaComparedPixels": "63560"
-            }
-          },
-          {
-            "kind": "visual",
-            "severity": "warn",
-            "message": "default: 49.1% of pixels differ from reference",
-            "detail": {
-              "key": "default",
-              "score": "0.490529",
-              "diffPixels": "44540"
-            }
-          }
-        ]
-      }
-    ],
-    "remote-catalog/src/snapshot/kotlin/ee/schimke/wearm3catalog/remote/EdgeButtonPreviews.kt#EdgeButtonRemote": [
-      {
-        "source": "figma",
-        "status": "warn",
-        "findings": [
-          {
-            "kind": "i18n",
-            "severity": "warn",
-            "message": "\"MMMMM MMMMM MMMMM\" risks truncation when localized: ≈252dp expanded vs 150dp available.",
-            "detail": {
-              "label": "MMMMM MMMMM MMMMM",
-              "availableWidth": "150",
-              "estimatedWidth": "140",
-              "expansionFactor": "1.8",
-              "estimatedExpandedWidth": "252"
-            },
-            "anchors": [
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 152,
-                  "y": 63,
-                  "width": 150,
-                  "height": 71
-                },
-                "label": "MMMMM MMMMM MMMMM"
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "spacing: candidate resolved no spacing tokens; compliance not evaluated (3 spec tokens)",
-            "detail": {
-              "token": "spacing.*",
-              "unverified": "true",
-              "specCount": "3"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 192,
-                  "height": 59
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "colors.label has no Material-role mapping; unverified (spec #210F48)",
-            "detail": {
-              "token": "colors.label",
-              "expected": "#210F48",
-              "unmapped": "true"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 192,
-                  "height": 59
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "typography.label has no Material-role mapping; unverified (spec {\"fontFamily\":\"Roboto Flex\",\"fontSize\":15,\"fontWeight\":500,\"lineHeight\":18,\"letterSpacing\":0.4000000059604645})",
-            "detail": {
-              "token": "typography.label",
-              "expected": "{\"fontFamily\":\"Roboto Flex\",\"fontSize\":15,\"fontWeight\":500,\"lineHeight\":18,\"letterSpacing\":0.4000000059604645}",
-              "unmapped": "true"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 192,
-                  "height": 59
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "pairing",
-            "severity": "info",
-            "message": "reference renders with Swap icon (24)=71422:44887, Swap icon (32)=71422:45115, Swap icon (36)=71422:45068, Text=MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM — component property defaults the variant name does not state",
-            "detail": {
-              "properties": "[{\"name\":\"Swap icon (24)\",\"type\":\"instance-swap\",\"value\":\"71422:44887\"},{\"name\":\"Swap icon (32)\",\"type\":\"instance-swap\",\"value\":\"71422:45115\"},{\"name\":\"Swap icon (36)\",\"type\":\"instance-swap\",\"value\":\"71422:45068\"},{\"name\":\"Text\",\"type\":\"text\",\"value\":\"MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM\"}]"
-            }
-          },
-          {
-            "kind": "visual",
-            "severity": "warn",
-            "message": "default: reference 454×140 vs candidate 454×200; compared over their 454×140 overlap, 30.0% of the frame uncovered",
-            "detail": {
-              "key": "default",
-              "dw": "0",
-              "dh": "-60",
-              "borderPixels": "27240",
-              "contentPixels": "17300"
-            }
-          },
-          {
-            "kind": "visual",
-            "severity": "warn",
-            "message": "default: 20.0% of aligned pixels are opaque in the reference but transparent in the candidate",
-            "detail": {
-              "key": "default",
-              "alphaLossRatio": "0.199591",
-              "alphaLossPixels": "12686",
-              "alphaComparedPixels": "63560"
-            }
-          },
-          {
-            "kind": "visual",
-            "severity": "warn",
-            "message": "default: 49.1% of pixels differ from reference",
-            "detail": {
-              "key": "default",
-              "score": "0.490529",
-              "diffPixels": "44540"
-            }
-          }
-        ]
-      }
-    ],
-    "ee.schimke.wearm3catalog.remote.LinearProgressPreviewsKt.LinearProgressRemote_width=227dp,height=100dp,dpi=320": [
-      {
-        "source": "figma",
-        "status": "warn",
-        "findings": [
-          {
-            "kind": "semantic",
-            "severity": "warn",
-            "message": "candidate exposes no accessibility roles",
-            "detail": {
-              "node": "tree",
-              "field": "role"
-            }
-          },
-          {
-            "kind": "semantic",
-            "severity": "warn",
-            "message": "candidate exposes no accessible labels",
-            "detail": {
-              "node": "tree",
-              "field": "label"
-            }
-          },
-          {
-            "kind": "visual",
-            "severity": "info",
-            "message": "default: reference and candidate differ slightly in size (292×20 vs 292×24); compared over their overlap",
-            "detail": {
-              "key": "default",
-              "dw": "0",
-              "dh": "-4",
-              "borderPixels": "1168",
-              "contentPixels": "2870"
-            }
-          },
-          {
-            "kind": "visual",
-            "severity": "warn",
-            "message": "default: 57.6% of pixels differ from reference",
-            "detail": {
-              "key": "default",
-              "score": "0.576199",
-              "diffPixels": "4038"
-            }
-          }
-        ]
-      }
-    ],
-    "remote-catalog/src/snapshot/kotlin/ee/schimke/wearm3catalog/remote/LinearProgressPreviews.kt#LinearProgressRemote": [
-      {
-        "source": "figma",
-        "status": "warn",
-        "findings": [
-          {
-            "kind": "semantic",
-            "severity": "warn",
-            "message": "candidate exposes no accessibility roles",
-            "detail": {
-              "node": "tree",
-              "field": "role"
-            }
-          },
-          {
-            "kind": "semantic",
-            "severity": "warn",
-            "message": "candidate exposes no accessible labels",
-            "detail": {
-              "node": "tree",
-              "field": "label"
-            }
-          },
-          {
-            "kind": "visual",
-            "severity": "info",
-            "message": "default: reference and candidate differ slightly in size (292×20 vs 292×24); compared over their overlap",
-            "detail": {
-              "key": "default",
-              "dw": "0",
-              "dh": "-4",
-              "borderPixels": "1168",
-              "contentPixels": "2870"
-            }
-          },
-          {
-            "kind": "visual",
-            "severity": "warn",
-            "message": "default: 57.6% of pixels differ from reference",
-            "detail": {
-              "key": "default",
-              "score": "0.576199",
-              "diffPixels": "4038"
-            }
-          }
-        ]
-      }
-    ],
-    "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.CheckboxRowRemote_width=227dp,height=100dp,dpi=320": [
-      {
-        "source": "figma",
-        "status": "warn",
-        "findings": [
-          {
-            "kind": "i18n",
-            "severity": "warn",
-            "message": "\"Primary\" risks truncation when localized: ≈116dp expanded vs 114dp available.",
-            "detail": {
-              "label": "Primary",
-              "availableWidth": "114",
-              "estimatedWidth": "58",
-              "expansionFactor": "2",
-              "estimatedExpandedWidth": "116"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 46,
-                  "y": 8,
-                  "width": 82,
-                  "height": 18
-                },
-                "label": "Primary"
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 83,
-                  "y": 67,
-                  "width": 114,
-                  "height": 35
-                },
-                "label": "Primary"
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "spacing.paddingStart: candidate resolved no value; unverified (spec 14)",
-            "detail": {
-              "token": "spacing.paddingStart",
-              "expected": "14",
-              "unverified": "true"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 172,
-                  "height": 52
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "spacing.paddingEnd: candidate resolved no value; unverified (spec 14)",
-            "detail": {
-              "token": "spacing.paddingEnd",
-              "expected": "14",
-              "unverified": "true"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 172,
-                  "height": 52
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "radius: candidate resolved no radius tokens; compliance not evaluated (1 spec token)",
-            "detail": {
-              "token": "radius.*",
-              "unverified": "true",
-              "specCount": "1"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 172,
-                  "height": 52
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "colors.container has no Material-role mapping; unverified (spec #4D3D76)",
-            "detail": {
-              "token": "colors.container",
-              "expected": "#4D3D76",
-              "unmapped": "true"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 172,
-                  "height": 52
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "colors.label has no Material-role mapping; unverified (spec #F6EDFF)",
-            "detail": {
-              "token": "colors.label",
-              "expected": "#F6EDFF",
-              "unmapped": "true"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 172,
-                  "height": 52
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "typography.label has no Material-role mapping; unverified (spec {\"fontFamily\":\"Roboto Flex\",\"fontSize\":15,\"fontWeight\":500,\"lineHeight\":18,\"letterSpacing\":0.4000000059604645})",
-            "detail": {
-              "token": "typography.label",
-              "expected": "{\"fontFamily\":\"Roboto Flex\",\"fontSize\":15,\"fontWeight\":500,\"lineHeight\":18,\"letterSpacing\":0.4000000059604645}",
-              "unmapped": "true"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 172,
-                  "height": 52
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "pairing",
-            "severity": "info",
-            "message": "reference renders with Icon=true, Primary label (1-3 lines)=Primary, Secondary label=true, Secondary label (1-2 lines)=Secondary, Swap icon (26)=71422:45279, Swap toggle icon (24)=71422:44890, Task Check=true — component property defaults the variant name does not state",
-            "detail": {
-              "properties": "[{\"name\":\"Icon\",\"type\":\"boolean\",\"value\":\"true\"},{\"name\":\"Primary label (1-3 lines)\",\"type\":\"text\",\"value\":\"Primary\"},{\"name\":\"Secondary label\",\"type\":\"boolean\",\"value\":\"true\"},{\"name\":\"Secondary label (1-2 lines)\",\"type\":\"text\",\"value\":\"Secondary\"},{\"name\":\"Swap icon (26)\",\"type\":\"instance-swap\",\"value\":\"71422:45279\"},{\"name\":\"Swap toggle icon (24)\",\"type\":\"instance-swap\",\"value\":\"71422:44890\"},{\"name\":\"Task Check\",\"type\":\"boolean\",\"value\":\"true\"}]"
-            }
-          },
-          {
-            "kind": "layout",
-            "severity": "warn",
-            "message": "layout \"Primary\": offset (15, -17), size Δ(39, 5) vs candidate",
-            "detail": {
-              "label": "Primary",
-              "dx": "15",
-              "dy": "-17",
-              "dw": "39",
-              "dh": "5"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 46,
-                  "y": 8,
-                  "width": 82,
-                  "height": 18
-                },
-                "label": "Primary"
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 83,
-                  "y": 67,
-                  "width": 114,
-                  "height": 35
-                },
-                "label": "Primary"
-              }
-            ]
-          },
-          {
-            "kind": "layout",
-            "severity": "warn",
-            "message": "layout \"Secondary\": offset (15, -11), size Δ(30, 5) vs candidate",
-            "detail": {
-              "label": "Secondary",
-              "dx": "15",
-              "dy": "-11",
-              "dw": "30",
-              "dh": "5"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 46,
-                  "y": 28,
-                  "width": 82,
-                  "height": 16
-                },
-                "label": "Secondary"
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 83,
-                  "y": 104,
-                  "width": 137,
-                  "height": 30
-                },
-                "label": "Secondary"
-              }
-            ]
-          },
-          {
-            "kind": "visual",
-            "severity": "warn",
-            "message": "default: 8.0% of pixels differ from reference",
-            "detail": {
-              "key": "default",
-              "score": "0.080417",
-              "diffPixels": "2877"
-            }
-          }
-        ]
-      }
-    ],
-    "remote-catalog/src/snapshot/kotlin/ee/schimke/wearm3catalog/remote/SelectionPreviews.kt#CheckboxRowRemote": [
-      {
-        "source": "figma",
-        "status": "warn",
-        "findings": [
-          {
-            "kind": "i18n",
-            "severity": "warn",
-            "message": "\"Primary\" risks truncation when localized: ≈116dp expanded vs 114dp available.",
-            "detail": {
-              "label": "Primary",
-              "availableWidth": "114",
-              "estimatedWidth": "58",
-              "expansionFactor": "2",
-              "estimatedExpandedWidth": "116"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 46,
-                  "y": 8,
-                  "width": 82,
-                  "height": 18
-                },
-                "label": "Primary"
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 83,
-                  "y": 67,
-                  "width": 114,
-                  "height": 35
-                },
-                "label": "Primary"
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "spacing.paddingStart: candidate resolved no value; unverified (spec 14)",
-            "detail": {
-              "token": "spacing.paddingStart",
-              "expected": "14",
-              "unverified": "true"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 172,
-                  "height": 52
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "spacing.paddingEnd: candidate resolved no value; unverified (spec 14)",
-            "detail": {
-              "token": "spacing.paddingEnd",
-              "expected": "14",
-              "unverified": "true"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 172,
-                  "height": 52
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "radius: candidate resolved no radius tokens; compliance not evaluated (1 spec token)",
-            "detail": {
-              "token": "radius.*",
-              "unverified": "true",
-              "specCount": "1"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 172,
-                  "height": 52
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "colors.container has no Material-role mapping; unverified (spec #4D3D76)",
-            "detail": {
-              "token": "colors.container",
-              "expected": "#4D3D76",
-              "unmapped": "true"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 172,
-                  "height": 52
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "colors.label has no Material-role mapping; unverified (spec #F6EDFF)",
-            "detail": {
-              "token": "colors.label",
-              "expected": "#F6EDFF",
-              "unmapped": "true"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 172,
-                  "height": 52
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "typography.label has no Material-role mapping; unverified (spec {\"fontFamily\":\"Roboto Flex\",\"fontSize\":15,\"fontWeight\":500,\"lineHeight\":18,\"letterSpacing\":0.4000000059604645})",
-            "detail": {
-              "token": "typography.label",
-              "expected": "{\"fontFamily\":\"Roboto Flex\",\"fontSize\":15,\"fontWeight\":500,\"lineHeight\":18,\"letterSpacing\":0.4000000059604645}",
-              "unmapped": "true"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 172,
-                  "height": 52
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "pairing",
-            "severity": "info",
-            "message": "reference renders with Icon=true, Primary label (1-3 lines)=Primary, Secondary label=true, Secondary label (1-2 lines)=Secondary, Swap icon (26)=71422:45279, Swap toggle icon (24)=71422:44890, Task Check=true — component property defaults the variant name does not state",
-            "detail": {
-              "properties": "[{\"name\":\"Icon\",\"type\":\"boolean\",\"value\":\"true\"},{\"name\":\"Primary label (1-3 lines)\",\"type\":\"text\",\"value\":\"Primary\"},{\"name\":\"Secondary label\",\"type\":\"boolean\",\"value\":\"true\"},{\"name\":\"Secondary label (1-2 lines)\",\"type\":\"text\",\"value\":\"Secondary\"},{\"name\":\"Swap icon (26)\",\"type\":\"instance-swap\",\"value\":\"71422:45279\"},{\"name\":\"Swap toggle icon (24)\",\"type\":\"instance-swap\",\"value\":\"71422:44890\"},{\"name\":\"Task Check\",\"type\":\"boolean\",\"value\":\"true\"}]"
-            }
-          },
-          {
-            "kind": "layout",
-            "severity": "warn",
-            "message": "layout \"Primary\": offset (15, -17), size Δ(39, 5) vs candidate",
-            "detail": {
-              "label": "Primary",
-              "dx": "15",
-              "dy": "-17",
-              "dw": "39",
-              "dh": "5"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 46,
-                  "y": 8,
-                  "width": 82,
-                  "height": 18
-                },
-                "label": "Primary"
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 83,
-                  "y": 67,
-                  "width": 114,
-                  "height": 35
-                },
-                "label": "Primary"
-              }
-            ]
-          },
-          {
-            "kind": "layout",
-            "severity": "warn",
-            "message": "layout \"Secondary\": offset (15, -11), size Δ(30, 5) vs candidate",
-            "detail": {
-              "label": "Secondary",
-              "dx": "15",
-              "dy": "-11",
-              "dw": "30",
-              "dh": "5"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 46,
-                  "y": 28,
-                  "width": 82,
-                  "height": 16
-                },
-                "label": "Secondary"
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 83,
-                  "y": 104,
-                  "width": 137,
-                  "height": 30
-                },
-                "label": "Secondary"
-              }
-            ]
-          },
-          {
-            "kind": "visual",
-            "severity": "warn",
-            "message": "default: 8.0% of pixels differ from reference",
-            "detail": {
-              "key": "default",
-              "score": "0.080417",
-              "diffPixels": "2877"
-            }
-          }
-        ]
-      }
-    ],
-    "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.RadioRowRemote_width=227dp,height=100dp,dpi=320": [
-      {
-        "source": "figma",
-        "status": "warn",
-        "findings": [
-          {
-            "kind": "i18n",
-            "severity": "warn",
-            "message": "\"Primary\" risks truncation when localized: ≈116dp expanded vs 114dp available.",
-            "detail": {
-              "label": "Primary",
-              "availableWidth": "114",
-              "estimatedWidth": "58",
-              "expansionFactor": "2",
-              "estimatedExpandedWidth": "116"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 46,
-                  "y": 8,
-                  "width": 82,
-                  "height": 18
-                },
-                "label": "Primary"
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 83,
-                  "y": 67,
-                  "width": 114,
-                  "height": 35
-                },
-                "label": "Primary"
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "spacing.paddingStart: candidate resolved no value; unverified (spec 14)",
-            "detail": {
-              "token": "spacing.paddingStart",
-              "expected": "14",
-              "unverified": "true"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 172,
-                  "height": 52
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "spacing.paddingEnd: candidate resolved no value; unverified (spec 14)",
-            "detail": {
-              "token": "spacing.paddingEnd",
-              "expected": "14",
-              "unverified": "true"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 172,
-                  "height": 52
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "radius: candidate resolved no radius tokens; compliance not evaluated (1 spec token)",
-            "detail": {
-              "token": "radius.*",
-              "unverified": "true",
-              "specCount": "1"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 172,
-                  "height": 52
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "colors.container has no Material-role mapping; unverified (spec #4D3D76)",
-            "detail": {
-              "token": "colors.container",
-              "expected": "#4D3D76",
-              "unmapped": "true"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 172,
-                  "height": 52
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "colors.label has no Material-role mapping; unverified (spec #F6EDFF)",
-            "detail": {
-              "token": "colors.label",
-              "expected": "#F6EDFF",
-              "unmapped": "true"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 172,
-                  "height": 52
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "typography.label has no Material-role mapping; unverified (spec {\"fontFamily\":\"Roboto Flex\",\"fontSize\":15,\"fontWeight\":500,\"lineHeight\":18,\"letterSpacing\":0.4000000059604645})",
-            "detail": {
-              "token": "typography.label",
-              "expected": "{\"fontFamily\":\"Roboto Flex\",\"fontSize\":15,\"fontWeight\":500,\"lineHeight\":18,\"letterSpacing\":0.4000000059604645}",
-              "unmapped": "true"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 172,
-                  "height": 52
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "pairing",
-            "severity": "info",
-            "message": "reference renders with Icon=true, Primary label (1-3 lines)=Primary, Secondary label=true, Secondary label (1-2 lines)=Secondary, Swap icon (26)=71422:45279, Swap toggle icon (24)=71422:44890, Task Check=true — component property defaults the variant name does not state",
-            "detail": {
-              "properties": "[{\"name\":\"Icon\",\"type\":\"boolean\",\"value\":\"true\"},{\"name\":\"Primary label (1-3 lines)\",\"type\":\"text\",\"value\":\"Primary\"},{\"name\":\"Secondary label\",\"type\":\"boolean\",\"value\":\"true\"},{\"name\":\"Secondary label (1-2 lines)\",\"type\":\"text\",\"value\":\"Secondary\"},{\"name\":\"Swap icon (26)\",\"type\":\"instance-swap\",\"value\":\"71422:45279\"},{\"name\":\"Swap toggle icon (24)\",\"type\":\"instance-swap\",\"value\":\"71422:44890\"},{\"name\":\"Task Check\",\"type\":\"boolean\",\"value\":\"true\"}]"
-            }
-          },
-          {
-            "kind": "layout",
-            "severity": "warn",
-            "message": "layout \"Primary\": offset (15, -17), size Δ(39, 5) vs candidate",
-            "detail": {
-              "label": "Primary",
-              "dx": "15",
-              "dy": "-17",
-              "dw": "39",
-              "dh": "5"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 46,
-                  "y": 8,
-                  "width": 82,
-                  "height": 18
-                },
-                "label": "Primary"
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 83,
-                  "y": 67,
-                  "width": 114,
-                  "height": 35
-                },
-                "label": "Primary"
-              }
-            ]
-          },
-          {
-            "kind": "layout",
-            "severity": "warn",
-            "message": "layout \"Secondary\": offset (15, -11), size Δ(30, 5) vs candidate",
-            "detail": {
-              "label": "Secondary",
-              "dx": "15",
-              "dy": "-11",
-              "dw": "30",
-              "dh": "5"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 46,
-                  "y": 28,
-                  "width": 82,
-                  "height": 16
-                },
-                "label": "Secondary"
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 83,
-                  "y": 104,
-                  "width": 137,
-                  "height": 30
-                },
-                "label": "Secondary"
-              }
-            ]
-          },
-          {
-            "kind": "visual",
-            "severity": "warn",
-            "message": "default: 6.6% of pixels differ from reference",
-            "detail": {
-              "key": "default",
-              "score": "0.066134",
-              "diffPixels": "2366"
-            }
-          }
-        ]
-      }
-    ],
-    "remote-catalog/src/snapshot/kotlin/ee/schimke/wearm3catalog/remote/SelectionPreviews.kt#RadioRowRemote": [
-      {
-        "source": "figma",
-        "status": "warn",
-        "findings": [
-          {
-            "kind": "i18n",
-            "severity": "warn",
-            "message": "\"Primary\" risks truncation when localized: ≈116dp expanded vs 114dp available.",
-            "detail": {
-              "label": "Primary",
-              "availableWidth": "114",
-              "estimatedWidth": "58",
-              "expansionFactor": "2",
-              "estimatedExpandedWidth": "116"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 46,
-                  "y": 8,
-                  "width": 82,
-                  "height": 18
-                },
-                "label": "Primary"
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 83,
-                  "y": 67,
-                  "width": 114,
-                  "height": 35
-                },
-                "label": "Primary"
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "spacing.paddingStart: candidate resolved no value; unverified (spec 14)",
-            "detail": {
-              "token": "spacing.paddingStart",
-              "expected": "14",
-              "unverified": "true"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 172,
-                  "height": 52
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "spacing.paddingEnd: candidate resolved no value; unverified (spec 14)",
-            "detail": {
-              "token": "spacing.paddingEnd",
-              "expected": "14",
-              "unverified": "true"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 172,
-                  "height": 52
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "radius: candidate resolved no radius tokens; compliance not evaluated (1 spec token)",
-            "detail": {
-              "token": "radius.*",
-              "unverified": "true",
-              "specCount": "1"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 172,
-                  "height": 52
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "colors.container has no Material-role mapping; unverified (spec #4D3D76)",
-            "detail": {
-              "token": "colors.container",
-              "expected": "#4D3D76",
-              "unmapped": "true"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 172,
-                  "height": 52
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "colors.label has no Material-role mapping; unverified (spec #F6EDFF)",
-            "detail": {
-              "token": "colors.label",
-              "expected": "#F6EDFF",
-              "unmapped": "true"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 172,
-                  "height": 52
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "typography.label has no Material-role mapping; unverified (spec {\"fontFamily\":\"Roboto Flex\",\"fontSize\":15,\"fontWeight\":500,\"lineHeight\":18,\"letterSpacing\":0.4000000059604645})",
-            "detail": {
-              "token": "typography.label",
-              "expected": "{\"fontFamily\":\"Roboto Flex\",\"fontSize\":15,\"fontWeight\":500,\"lineHeight\":18,\"letterSpacing\":0.4000000059604645}",
-              "unmapped": "true"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 172,
-                  "height": 52
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "pairing",
-            "severity": "info",
-            "message": "reference renders with Icon=true, Primary label (1-3 lines)=Primary, Secondary label=true, Secondary label (1-2 lines)=Secondary, Swap icon (26)=71422:45279, Swap toggle icon (24)=71422:44890, Task Check=true — component property defaults the variant name does not state",
-            "detail": {
-              "properties": "[{\"name\":\"Icon\",\"type\":\"boolean\",\"value\":\"true\"},{\"name\":\"Primary label (1-3 lines)\",\"type\":\"text\",\"value\":\"Primary\"},{\"name\":\"Secondary label\",\"type\":\"boolean\",\"value\":\"true\"},{\"name\":\"Secondary label (1-2 lines)\",\"type\":\"text\",\"value\":\"Secondary\"},{\"name\":\"Swap icon (26)\",\"type\":\"instance-swap\",\"value\":\"71422:45279\"},{\"name\":\"Swap toggle icon (24)\",\"type\":\"instance-swap\",\"value\":\"71422:44890\"},{\"name\":\"Task Check\",\"type\":\"boolean\",\"value\":\"true\"}]"
-            }
-          },
-          {
-            "kind": "layout",
-            "severity": "warn",
-            "message": "layout \"Primary\": offset (15, -17), size Δ(39, 5) vs candidate",
-            "detail": {
-              "label": "Primary",
-              "dx": "15",
-              "dy": "-17",
-              "dw": "39",
-              "dh": "5"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 46,
-                  "y": 8,
-                  "width": 82,
-                  "height": 18
-                },
-                "label": "Primary"
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 83,
-                  "y": 67,
-                  "width": 114,
-                  "height": 35
-                },
-                "label": "Primary"
-              }
-            ]
-          },
-          {
-            "kind": "layout",
-            "severity": "warn",
-            "message": "layout \"Secondary\": offset (15, -11), size Δ(30, 5) vs candidate",
-            "detail": {
-              "label": "Secondary",
-              "dx": "15",
-              "dy": "-11",
-              "dw": "30",
-              "dh": "5"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 46,
-                  "y": 28,
-                  "width": 82,
-                  "height": 16
-                },
-                "label": "Secondary"
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 83,
-                  "y": 104,
-                  "width": 137,
-                  "height": 30
-                },
-                "label": "Secondary"
-              }
-            ]
-          },
-          {
-            "kind": "visual",
-            "severity": "warn",
-            "message": "default: 6.6% of pixels differ from reference",
-            "detail": {
-              "key": "default",
-              "score": "0.066134",
-              "diffPixels": "2366"
-            }
-          }
-        ]
-      }
-    ],
-    "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.SwitchRowRemote_width=227dp,height=100dp,dpi=320": [
-      {
-        "source": "figma",
-        "status": "warn",
-        "findings": [
-          {
-            "kind": "i18n",
-            "severity": "warn",
-            "message": "\"Primary\" risks truncation when localized: ≈116dp expanded vs 114dp available.",
-            "detail": {
-              "label": "Primary",
-              "availableWidth": "114",
-              "estimatedWidth": "58",
-              "expansionFactor": "2",
-              "estimatedExpandedWidth": "116"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 46,
-                  "y": 8,
-                  "width": 74,
-                  "height": 18
-                },
-                "label": "Primary"
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 83,
-                  "y": 67,
-                  "width": 114,
-                  "height": 35
-                },
-                "label": "Primary"
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "spacing.paddingStart: candidate resolved no value; unverified (spec 14)",
-            "detail": {
-              "token": "spacing.paddingStart",
-              "expected": "14",
-              "unverified": "true"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 172,
-                  "height": 52
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "spacing.paddingEnd: candidate resolved no value; unverified (spec 14)",
-            "detail": {
-              "token": "spacing.paddingEnd",
-              "expected": "14",
-              "unverified": "true"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 172,
-                  "height": 52
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "radius: candidate resolved no radius tokens; compliance not evaluated (1 spec token)",
-            "detail": {
-              "token": "radius.*",
-              "unverified": "true",
-              "specCount": "1"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 172,
-                  "height": 52
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "colors.container has no Material-role mapping; unverified (spec #4D3D76)",
-            "detail": {
-              "token": "colors.container",
-              "expected": "#4D3D76",
-              "unmapped": "true"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 172,
-                  "height": 52
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "colors.label has no Material-role mapping; unverified (spec #F6EDFF)",
-            "detail": {
-              "token": "colors.label",
-              "expected": "#F6EDFF",
-              "unmapped": "true"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 172,
-                  "height": 52
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "typography.label has no Material-role mapping; unverified (spec {\"fontFamily\":\"Roboto Flex\",\"fontSize\":15,\"fontWeight\":500,\"lineHeight\":18,\"letterSpacing\":0.4000000059604645})",
-            "detail": {
-              "token": "typography.label",
-              "expected": "{\"fontFamily\":\"Roboto Flex\",\"fontSize\":15,\"fontWeight\":500,\"lineHeight\":18,\"letterSpacing\":0.4000000059604645}",
-              "unmapped": "true"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 172,
-                  "height": 52
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "pairing",
-            "severity": "info",
-            "message": "reference renders with Icon=true, Primary label (1-3 lines)=Primary, Secondary label=true, Secondary label (1-2 lines)=Secondary, Swap icon (26)=71422:45279, Swap toggle icon (24)=71422:44890, Task Check=true — component property defaults the variant name does not state",
-            "detail": {
-              "properties": "[{\"name\":\"Icon\",\"type\":\"boolean\",\"value\":\"true\"},{\"name\":\"Primary label (1-3 lines)\",\"type\":\"text\",\"value\":\"Primary\"},{\"name\":\"Secondary label\",\"type\":\"boolean\",\"value\":\"true\"},{\"name\":\"Secondary label (1-2 lines)\",\"type\":\"text\",\"value\":\"Secondary\"},{\"name\":\"Swap icon (26)\",\"type\":\"instance-swap\",\"value\":\"71422:45279\"},{\"name\":\"Swap toggle icon (24)\",\"type\":\"instance-swap\",\"value\":\"71422:44890\"},{\"name\":\"Task Check\",\"type\":\"boolean\",\"value\":\"true\"}]"
-            }
-          },
-          {
-            "kind": "layout",
-            "severity": "warn",
-            "message": "layout \"Primary\": offset (15, -17), size Δ(31, 5) vs candidate",
-            "detail": {
-              "label": "Primary",
-              "dx": "15",
-              "dy": "-17",
-              "dw": "31",
-              "dh": "5"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 46,
-                  "y": 8,
-                  "width": 74,
-                  "height": 18
-                },
-                "label": "Primary"
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 83,
-                  "y": 67,
-                  "width": 114,
-                  "height": 35
-                },
-                "label": "Primary"
-              }
-            ]
-          },
-          {
-            "kind": "layout",
-            "severity": "warn",
-            "message": "layout \"Secondary\": offset (15, -11), size Δ(22, 5) vs candidate",
-            "detail": {
-              "label": "Secondary",
-              "dx": "15",
-              "dy": "-11",
-              "dw": "22",
-              "dh": "5"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 46,
-                  "y": 28,
-                  "width": 74,
-                  "height": 16
-                },
-                "label": "Secondary"
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 83,
-                  "y": 104,
-                  "width": 137,
-                  "height": 30
-                },
-                "label": "Secondary"
-              }
-            ]
-          },
-          {
-            "kind": "visual",
-            "severity": "warn",
-            "message": "default: 8.6% of pixels differ from reference",
-            "detail": {
-              "key": "default",
-              "score": "0.086175",
-              "diffPixels": "3083"
-            }
-          }
-        ]
-      }
-    ],
-    "remote-catalog/src/snapshot/kotlin/ee/schimke/wearm3catalog/remote/SelectionPreviews.kt#SwitchRowRemote": [
-      {
-        "source": "figma",
-        "status": "warn",
-        "findings": [
-          {
-            "kind": "i18n",
-            "severity": "warn",
-            "message": "\"Primary\" risks truncation when localized: ≈116dp expanded vs 114dp available.",
-            "detail": {
-              "label": "Primary",
-              "availableWidth": "114",
-              "estimatedWidth": "58",
-              "expansionFactor": "2",
-              "estimatedExpandedWidth": "116"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 46,
-                  "y": 8,
-                  "width": 74,
-                  "height": 18
-                },
-                "label": "Primary"
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 83,
-                  "y": 67,
-                  "width": 114,
-                  "height": 35
-                },
-                "label": "Primary"
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "spacing.paddingStart: candidate resolved no value; unverified (spec 14)",
-            "detail": {
-              "token": "spacing.paddingStart",
-              "expected": "14",
-              "unverified": "true"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 172,
-                  "height": 52
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "spacing.paddingEnd: candidate resolved no value; unverified (spec 14)",
-            "detail": {
-              "token": "spacing.paddingEnd",
-              "expected": "14",
-              "unverified": "true"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 172,
-                  "height": 52
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "radius: candidate resolved no radius tokens; compliance not evaluated (1 spec token)",
-            "detail": {
-              "token": "radius.*",
-              "unverified": "true",
-              "specCount": "1"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 172,
-                  "height": 52
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "colors.container has no Material-role mapping; unverified (spec #4D3D76)",
-            "detail": {
-              "token": "colors.container",
-              "expected": "#4D3D76",
-              "unmapped": "true"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 172,
-                  "height": 52
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "colors.label has no Material-role mapping; unverified (spec #F6EDFF)",
-            "detail": {
-              "token": "colors.label",
-              "expected": "#F6EDFF",
-              "unmapped": "true"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 172,
-                  "height": 52
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "token",
-            "severity": "info",
-            "message": "typography.label has no Material-role mapping; unverified (spec {\"fontFamily\":\"Roboto Flex\",\"fontSize\":15,\"fontWeight\":500,\"lineHeight\":18,\"letterSpacing\":0.4000000059604645})",
-            "detail": {
-              "token": "typography.label",
-              "expected": "{\"fontFamily\":\"Roboto Flex\",\"fontSize\":15,\"fontWeight\":500,\"lineHeight\":18,\"letterSpacing\":0.4000000059604645}",
-              "unmapped": "true"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 172,
-                  "height": 52
-                }
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 0,
-                  "y": 0,
-                  "width": 454,
-                  "height": 200
-                }
-              }
-            ]
-          },
-          {
-            "kind": "pairing",
-            "severity": "info",
-            "message": "reference renders with Icon=true, Primary label (1-3 lines)=Primary, Secondary label=true, Secondary label (1-2 lines)=Secondary, Swap icon (26)=71422:45279, Swap toggle icon (24)=71422:44890, Task Check=true — component property defaults the variant name does not state",
-            "detail": {
-              "properties": "[{\"name\":\"Icon\",\"type\":\"boolean\",\"value\":\"true\"},{\"name\":\"Primary label (1-3 lines)\",\"type\":\"text\",\"value\":\"Primary\"},{\"name\":\"Secondary label\",\"type\":\"boolean\",\"value\":\"true\"},{\"name\":\"Secondary label (1-2 lines)\",\"type\":\"text\",\"value\":\"Secondary\"},{\"name\":\"Swap icon (26)\",\"type\":\"instance-swap\",\"value\":\"71422:45279\"},{\"name\":\"Swap toggle icon (24)\",\"type\":\"instance-swap\",\"value\":\"71422:44890\"},{\"name\":\"Task Check\",\"type\":\"boolean\",\"value\":\"true\"}]"
-            }
-          },
-          {
-            "kind": "layout",
-            "severity": "warn",
-            "message": "layout \"Primary\": offset (15, -17), size Δ(31, 5) vs candidate",
-            "detail": {
-              "label": "Primary",
-              "dx": "15",
-              "dy": "-17",
-              "dw": "31",
-              "dh": "5"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 46,
-                  "y": 8,
-                  "width": 74,
-                  "height": 18
-                },
-                "label": "Primary"
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 83,
-                  "y": 67,
-                  "width": 114,
-                  "height": 35
-                },
-                "label": "Primary"
-              }
-            ]
-          },
-          {
-            "kind": "layout",
-            "severity": "warn",
-            "message": "layout \"Secondary\": offset (15, -11), size Δ(22, 5) vs candidate",
-            "detail": {
-              "label": "Secondary",
-              "dx": "15",
-              "dy": "-11",
-              "dw": "22",
-              "dh": "5"
-            },
-            "anchors": [
-              {
-                "side": "reference",
-                "bounds": {
-                  "x": 46,
-                  "y": 28,
-                  "width": 74,
-                  "height": 16
-                },
-                "label": "Secondary"
-              },
-              {
-                "side": "actual",
-                "bounds": {
-                  "x": 83,
-                  "y": 104,
-                  "width": 137,
-                  "height": 30
-                },
-                "label": "Secondary"
-              }
-            ]
-          },
-          {
-            "kind": "visual",
-            "severity": "warn",
-            "message": "default: 8.6% of pixels differ from reference",
-            "detail": {
-              "key": "default",
-              "score": "0.086175",
-              "diffPixels": "3083"
-            }
-          }
-        ]
-      }
-    ],
     "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320": [
       {
         "source": "figma",
@@ -23654,7 +23654,7 @@
         ]
       }
     ],
-    "remote-catalog/src/snapshot/kotlin/ee/schimke/wearm3catalog/remote/SliderPreviews.kt#ValueSliderRemote": [
+    "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/SliderPreviews.kt#ValueSliderRemote": [
       {
         "source": "figma",
         "status": "warn",
@@ -23960,7 +23960,7 @@
         ]
       }
     ],
-    "remote-catalog/src/snapshot/kotlin/ee/schimke/wearm3catalog/remote/StepperPreviews.kt#ValueStepperRemote": [
+    "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/StepperPreviews.kt#ValueStepperRemote": [
       {
         "source": "figma",
         "status": "warn",

@@ -1,6 +1,6 @@
-## Remote Compose snapshot probe — androidx.dev build [17136190](https://androidx.dev/snapshots/builds/17136190/artifacts)
+## Remote Compose snapshot probe — androidx.dev build [17217313](https://androidx.dev/snapshots/builds/17217313/artifacts)
 
-Snapshot artifacts last updated `20261207062553`. Compiled: **no**.
+Snapshot artifacts last updated `20261214060016`. Compiled: **no**.
 
 **Why this is being reported**
 

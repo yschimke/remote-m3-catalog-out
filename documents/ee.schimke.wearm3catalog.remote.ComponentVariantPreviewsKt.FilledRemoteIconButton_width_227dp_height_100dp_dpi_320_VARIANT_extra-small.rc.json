@@ -6,7 +6,7 @@
         "contentDescription": "",
         "profiles": 512,
         "densityAtGeneration": 2.0,
-        "byteLength": 1662
+        "byteLength": 1497
     },
     "operations": [
         {
@@ -70,11 +70,9 @@
                             "type": "FloatExpression",
                             "id": 46,
                             "srcValues": [
-                                "@45",
-                                -1.0,
-                                "@3211267",
                                 1.0,
-                                "@3211265"
+                                "@45",
+                                "@3211266"
                             ],
                             "animation": null
                         },
@@ -122,7 +120,7 @@
                             "list": [
                                 {
                                     "type": "TextData",
-                                    "textId": 61,
+                                    "textId": 55,
                                     "text": "Add"
                                 },
                                 {
@@ -277,7 +275,7 @@
                                                         "A11Y"
                                                     ],
                                                     "type": "CoreSemantics",
-                                                    "contentDescriptionId": 61,
+                                                    "contentDescriptionId": 55,
                                                     "role": "UNKNOWN",
                                                     "textId": 0,
                                                     "stateDescriptionId": 0,
@@ -301,74 +299,15 @@
                                             "list": [
                                                 {
                                                     "type": "ComponentValue",
-                                                    "valueId": 62,
+                                                    "valueId": 56,
                                                     "componentValueType": "WIDTH",
                                                     "componentId": -9
                                                 },
                                                 {
                                                     "type": "ComponentValue",
-                                                    "valueId": 63,
+                                                    "valueId": 57,
                                                     "componentValueType": "HEIGHT",
                                                     "componentId": -9
-                                                },
-                                                {
-                                                    "type": "MatrixSave"
-                                                },
-                                                {
-                                                    "$tags": [
-                                                        "EXPRESSION"
-                                                    ],
-                                                    "type": "FloatExpression",
-                                                    "id": 64,
-                                                    "srcValues": [
-                                                        "@62",
-                                                        24.0,
-                                                        "@3211268"
-                                                    ],
-                                                    "animation": null
-                                                },
-                                                {
-                                                    "$tags": [
-                                                        "EXPRESSION"
-                                                    ],
-                                                    "type": "FloatExpression",
-                                                    "id": 65,
-                                                    "srcValues": [
-                                                        "@63",
-                                                        24.0,
-                                                        "@3211268"
-                                                    ],
-                                                    "animation": null
-                                                },
-                                                {
-                                                    "scaleX": [
-                                                        "@64",
-                                                        "@64"
-                                                    ],
-                                                    "scaleY": [
-                                                        "@65",
-                                                        "@65"
-                                                    ],
-                                                    "pivotX": [
-                                                        "NaN",
-                                                        "NaN"
-                                                    ],
-                                                    "pivotY": [
-                                                        "NaN",
-                                                        "NaN"
-                                                    ],
-                                                    "type": "MatrixScale"
-                                                },
-                                                {
-                                                    "type": "ColorConstant",
-                                                    "color": "0xff210f48",
-                                                    "colorId": 66
-                                                },
-                                                {
-                                                    "type": "NamedVariable",
-                                                    "varId": 66,
-                                                    "varName": "USER:WearM3.onPrimary",
-                                                    "varType": "COLOR_TYPE"
                                                 },
                                                 {
                                                     "type": "PaintData",
@@ -384,7 +323,7 @@
                                                             "{type=FontFamily, fontFamily=0}",
                                                             "{type=FontWeight, weight=400.0}",
                                                             "{type=TypeFace, italic=false}",
-                                                            "{type=ColorFilterID, id=66, mode=SRC_IN}",
+                                                            "{type=ClearColorFilter}",
                                                             "{type=BlendMode, mode=SRC_OVER}",
                                                             "{type=FilterBitmap, enabled=true}",
                                                             "{type=Shader, id=0}"
@@ -392,8 +331,76 @@
                                                     }
                                                 },
                                                 {
+                                                    "type": "MatrixSave"
+                                                },
+                                                {
+                                                    "$tags": [
+                                                        "EXPRESSION"
+                                                    ],
+                                                    "type": "FloatExpression",
+                                                    "id": 58,
+                                                    "srcValues": [
+                                                        "@56",
+                                                        24.0,
+                                                        "@3211268"
+                                                    ],
+                                                    "animation": null
+                                                },
+                                                {
+                                                    "$tags": [
+                                                        "EXPRESSION"
+                                                    ],
+                                                    "type": "FloatExpression",
+                                                    "id": 59,
+                                                    "srcValues": [
+                                                        "@57",
+                                                        24.0,
+                                                        "@3211268"
+                                                    ],
+                                                    "animation": null
+                                                },
+                                                {
+                                                    "scaleX": [
+                                                        "@58",
+                                                        "@58"
+                                                    ],
+                                                    "scaleY": [
+                                                        "@59",
+                                                        "@59"
+                                                    ],
+                                                    "pivotX": [
+                                                        "NaN",
+                                                        "NaN"
+                                                    ],
+                                                    "pivotY": [
+                                                        "NaN",
+                                                        "NaN"
+                                                    ],
+                                                    "type": "MatrixScale"
+                                                },
+                                                {
+                                                    "type": "ColorConstant",
+                                                    "color": "0xff210f48",
+                                                    "colorId": 60
+                                                },
+                                                {
+                                                    "type": "NamedVariable",
+                                                    "varId": 60,
+                                                    "varName": "USER:WearM3.onPrimary",
+                                                    "varType": "COLOR_TYPE"
+                                                },
+                                                {
+                                                    "type": "PaintData",
+                                                    "paintBundle": {
+                                                        "type": "PaintBundle",
+                                                        "operations": [
+                                                            "{type=ColorFilterID, id=60, mode=SRC_IN}"
+                                                        ]
+                                                    }
+                                                },
+                                                {
                                                     "type": "PathData",
-                                                    "id": 67,
+                                                    "id": 61,
                                                     "path": [
                                                         "@10",
                                                         19.0,
@@ -463,7 +470,7 @@
                                                 },
                                                 {
                                                     "type": "DrawPath",
-                                                    "id": 67,
+                                                    "id": 61,
                                                     "start": 0.0,
                                                     "end": 1.0
                                                 },

@@ -6,7 +6,7 @@
         "contentDescription": "",
         "profiles": 512,
         "densityAtGeneration": 2.0,
-        "byteLength": 3936
+        "byteLength": 3807
     },
     "operations": [
         {
@@ -398,26 +398,24 @@
                                                                 "@3211268",
                                                                 "@27",
                                                                 "@3211268",
-                                                                1.0,
-                                                                "@3211266",
-                                                                0.5,
-                                                                "@3211270",
-                                                                15.0,
-                                                                "@3211267",
-                                                                15.0,
-                                                                "@3211265",
-                                                                "@33",
-                                                                14.0,
-                                                                "@3211268",
-                                                                "@27",
-                                                                "@3211268",
                                                                 1.5,
                                                                 "@3211266",
                                                                 0.0,
                                                                 "@3211271",
                                                                 9.0,
-                                                                "@3211267",
-                                                                "@3211265"
+                                                                "@33",
+                                                                14.0,
+                                                                "@3211268",
+                                                                "@27",
+                                                                "@3211268",
+                                                                1.0,
+                                                                "@3211266",
+                                                                0.5,
+                                                                "@3211270",
+                                                                15.0,
+                                                                15.0,
+                                                                "@3211289",
+                                                                "@3211289"
                                                             ],
                                                             "animation": null
                                                         },
@@ -625,26 +623,31 @@
                                                                 "@3211268",
                                                                 "@27",
                                                                 "@3211268",
-                                                                1.0,
-                                                                "@3211266",
-                                                                0.5,
-                                                                "@3211270",
-                                                                14.0,
-                                                                "@3211267",
-                                                                13.0,
-                                                                "@3211265",
-                                                                "@33",
-                                                                14.0,
-                                                                "@3211268",
-                                                                "@27",
-                                                                "@3211268",
                                                                 1.5,
                                                                 "@3211266",
                                                                 0.0,
                                                                 "@3211271",
                                                                 10.0,
+                                                                "@33",
+                                                                14.0,
+                                                                "@3211268",
+                                                                "@27",
+                                                                "@3211268",
+                                                                1.0,
+                                                                "@3211266",
+                                                                0.5,
+                                                                "@3211270",
+                                                                14.0,
+                                                                13.0,
+                                                                "@3211289",
+                                                                "@3211289",
+                                                                "@73",
+                                                                13.0,
                                                                 "@3211267",
-                                                                "@3211265"
+                                                                1.03,
+                                                                "@73",
+                                                                "@3211266",
+                                                                "@3211290"
                                                             ],
                                                             "animation": null
                                                         },
@@ -655,25 +658,7 @@
                                                             "type": "FloatExpression",
                                                             "id": 81,
                                                             "srcValues": [
-                                                                "@73",
-                                                                13.0,
-                                                                "@3211267"
-                                                            ],
-                                                            "animation": null
-                                                        },
-                                                        {
-                                                            "$tags": [
-                                                                "EXPRESSION"
-                                                            ],
-                                                            "type": "FloatExpression",
-                                                            "id": 82,
-                                                            "srcValues": [
                                                                 "@80",
-                                                                "@81",
-                                                                1.03,
-                                                                "@73",
-                                                                "@3211266",
-                                                                "@3211290",
                                                                 "@27",
                                                                 "@3211267"
                                                             ],
@@ -717,7 +702,7 @@
                                                                 -1.0
                                                             ],
                                                             "fontSize": [
-                                                                "@82",
+                                                                "@81",
                                                                 36.0
                                                             ],
                                                             "fontStyle": 0,
@@ -816,13 +801,13 @@
                                     "list": [
                                         {
                                             "type": "ComponentValue",
-                                            "valueId": 83,
+                                            "valueId": 82,
                                             "componentValueType": "WIDTH",
                                             "componentId": -23
                                         },
                                         {
                                             "type": "ComponentValue",
-                                            "valueId": 84,
+                                            "valueId": 83,
                                             "componentValueType": "HEIGHT",
                                             "componentId": -23
                                         },
@@ -933,7 +918,7 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 98,
+                                                    "id": 97,
                                                     "srcValues": [
                                                         "@27",
                                                         12.0,
@@ -946,7 +931,7 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 99,
+                                                    "id": 98,
                                                     "srcValues": [
                                                         "@68",
                                                         0.12,
@@ -956,11 +941,11 @@
                                                 },
                                                 {
                                                     "type": "ColorExpression",
-                                                    "id": 100,
+                                                    "id": 99,
                                                     "mode": "ARGB",
                                                     "a": [
-                                                        "@99",
-                                                        "@99"
+                                                        "@98",
+                                                        "@98"
                                                     ],
                                                     "r": [
                                                         "@62",
@@ -980,7 +965,7 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 101,
+                                                    "id": 100,
                                                     "srcValues": [
                                                         "@27",
                                                         2.0,
@@ -993,8 +978,8 @@
                                                     "paintBundle": {
                                                         "type": "PaintBundle",
                                                         "operations": [
-                                                            "{type=ColorId, id=100}",
-                                                            "{type=StrokeWidth, width={type=Variable, id=101}}",
+                                                            "{type=ColorId, id=99}",
+                                                            "{type=StrokeWidth, width={type=Variable, id=100}}",
                                                             "{type=StrokeCap, cap=0}",
                                                             "{type=StrokeJoin, strokeJoin=0}",
                                                             "{type=Style, style=1}",
@@ -1014,7 +999,7 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 102,
+                                                    "id": 101,
                                                     "srcValues": [
                                                         "@27",
                                                         9.0,
@@ -1024,27 +1009,27 @@
                                                 },
                                                 {
                                                     "cx": [
-                                                        "@98",
-                                                        "@98"
+                                                        "@97",
+                                                        "@97"
                                                     ],
                                                     "cy": [
-                                                        "@98",
-                                                        "@98"
+                                                        "@97",
+                                                        "@97"
                                                     ],
                                                     "radius": [
-                                                        "@102",
-                                                        "@102"
+                                                        "@101",
+                                                        "@101"
                                                     ],
                                                     "type": "DrawCircle"
                                                 },
                                                 {
                                                     "type": "ColorConstant",
                                                     "color": "0x00000000",
-                                                    "colorId": 103
+                                                    "colorId": 102
                                                 },
                                                 {
                                                     "type": "IntegerConstant",
-                                                    "id": 104,
+                                                    "id": 103,
                                                     "value": 0
                                                 },
                                                 {
@@ -1052,30 +1037,30 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 105,
+                                                    "id": 104,
                                                     "srcValues": [
                                                         0.0,
                                                         1.0,
-                                                        "@104",
+                                                        "@103",
                                                         "@3211290"
                                                     ],
                                                     "animation": null
                                                 },
                                                 {
                                                     "type": "ColorExpression",
-                                                    "id": 106,
+                                                    "id": 105,
                                                     "mode": "TWEEN",
                                                     "startColor": [
-                                                        103.0,
-                                                        103.0
+                                                        102.0,
+                                                        102.0
                                                     ],
                                                     "endColor": [
-                                                        100.0,
-                                                        100.0
+                                                        99.0,
+                                                        99.0
                                                     ],
                                                     "tween": [
-                                                        "@105",
-                                                        "@105"
+                                                        "@104",
+                                                        "@104"
                                                     ]
                                                 },
                                                 {
@@ -1083,7 +1068,7 @@
                                                     "paintBundle": {
                                                         "type": "PaintBundle",
                                                         "operations": [
-                                                            "{type=ColorId, id=106}",
+                                                            "{type=ColorId, id=105}",
                                                             "{type=StrokeWidth, width={type=Value, value=0.0}}",
                                                             "{type=Style, style=0}"
                                                         ]
@@ -1094,29 +1079,28 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 107,
+                                                    "id": 106,
                                                     "srcValues": [
-                                                        0.0,
                                                         "@27",
                                                         5.0,
                                                         "@3211267",
-                                                        "@105",
-                                                        "@3211313"
+                                                        "@104",
+                                                        "@3211267"
                                                     ],
                                                     "animation": null
                                                 },
                                                 {
                                                     "cx": [
-                                                        "@98",
-                                                        "@98"
+                                                        "@97",
+                                                        "@97"
                                                     ],
                                                     "cy": [
-                                                        "@98",
-                                                        "@98"
+                                                        "@97",
+                                                        "@97"
                                                     ],
                                                     "radius": [
-                                                        "@107",
-                                                        "@107"
+                                                        "@106",
+                                                        "@106"
                                                     ],
                                                     "type": "DrawCircle"
                                                 },

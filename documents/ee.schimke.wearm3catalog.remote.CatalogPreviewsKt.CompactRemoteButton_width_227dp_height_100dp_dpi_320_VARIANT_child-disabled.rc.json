@@ -6,7 +6,7 @@
         "contentDescription": "",
         "profiles": 512,
         "densityAtGeneration": 2.0,
-        "byteLength": 2461
+        "byteLength": 2263
     },
     "operations": [
         {
@@ -406,128 +406,15 @@
                                                             "list": [
                                                                 {
                                                                     "type": "ComponentValue",
-                                                                    "valueId": 62,
+                                                                    "valueId": 56,
                                                                     "componentValueType": "WIDTH",
                                                                     "componentId": -13
                                                                 },
                                                                 {
                                                                     "type": "ComponentValue",
-                                                                    "valueId": 63,
+                                                                    "valueId": 57,
                                                                     "componentValueType": "HEIGHT",
                                                                     "componentId": -13
-                                                                },
-                                                                {
-                                                                    "type": "MatrixSave"
-                                                                },
-                                                                {
-                                                                    "$tags": [
-                                                                        "EXPRESSION"
-                                                                    ],
-                                                                    "type": "FloatExpression",
-                                                                    "id": 64,
-                                                                    "srcValues": [
-                                                                        "@62",
-                                                                        24.0,
-                                                                        "@3211268"
-                                                                    ],
-                                                                    "animation": null
-                                                                },
-                                                                {
-                                                                    "$tags": [
-                                                                        "EXPRESSION"
-                                                                    ],
-                                                                    "type": "FloatExpression",
-                                                                    "id": 65,
-                                                                    "srcValues": [
-                                                                        "@63",
-                                                                        24.0,
-                                                                        "@3211268"
-                                                                    ],
-                                                                    "animation": null
-                                                                },
-                                                                {
-                                                                    "scaleX": [
-                                                                        "@64",
-                                                                        "@64"
-                                                                    ],
-                                                                    "scaleY": [
-                                                                        "@65",
-                                                                        "@65"
-                                                                    ],
-                                                                    "pivotX": [
-                                                                        "NaN",
-                                                                        "NaN"
-                                                                    ],
-                                                                    "pivotY": [
-                                                                        "NaN",
-                                                                        "NaN"
-                                                                    ],
-                                                                    "type": "MatrixScale"
-                                                                },
-                                                                {
-                                                                    "type": "ColorConstant",
-                                                                    "color": "0xfff6edff",
-                                                                    "colorId": 66
-                                                                },
-                                                                {
-                                                                    "type": "NamedVariable",
-                                                                    "varId": 66,
-                                                                    "varName": "USER:WearM3.onSurface",
-                                                                    "varType": "COLOR_TYPE"
-                                                                },
-                                                                {
-                                                                    "type": "COLOR_ALPHA",
-                                                                    "id": 67,
-                                                                    "colorId": 66
-                                                                },
-                                                                {
-                                                                    "$tags": [
-                                                                        "EXPRESSION"
-                                                                    ],
-                                                                    "type": "FloatExpression",
-                                                                    "id": 68,
-                                                                    "srcValues": [
-                                                                        "@67",
-                                                                        0.38,
-                                                                        "@3211267"
-                                                                    ],
-                                                                    "animation": null
-                                                                },
-                                                                {
-                                                                    "type": "COLOR_RED",
-                                                                    "id": 69,
-                                                                    "colorId": 66
-                                                                },
-                                                                {
-                                                                    "type": "COLOR_GREEN",
-                                                                    "id": 70,
-                                                                    "colorId": 66
-                                                                },
-                                                                {
-                                                                    "type": "COLOR_BLUE",
-                                                                    "id": 71,
-                                                                    "colorId": 66
-                                                                },
-                                                                {
-                                                                    "type": "ColorExpression",
-                                                                    "id": 72,
-                                                                    "mode": "ARGB",
-                                                                    "a": [
-                                                                        "@68",
-                                                                        "@68"
-                                                                    ],
-                                                                    "r": [
-                                                                        "@69",
-                                                                        "@69"
-                                                                    ],
-                                                                    "g": [
-                                                                        "@70",
-                                                                        "@70"
-                                                                    ],
-                                                                    "b": [
-                                                                        "@71",
-                                                                        "@71"
-                                                                    ]
                                                                 },
                                                                 {
                                                                     "type": "PaintData",
@@ -543,7 +430,7 @@
                                                                             "{type=FontFamily, fontFamily=0}",
                                                                             "{type=FontWeight, weight=400.0}",
                                                                             "{type=TypeFace, italic=false}",
-                                                                            "{type=ColorFilterID, id=72, mode=SRC_IN}",
+                                                                            "{type=ClearColorFilter}",
                                                                             "{type=BlendMode, mode=SRC_OVER}",
                                                                             "{type=FilterBitmap, enabled=true}",
                                                                             "{type=Shader, id=0}"
@@ -551,8 +438,130 @@
                                                                     }
                                                                 },
                                                                 {
+                                                                    "type": "MatrixSave"
+                                                                },
+                                                                {
+                                                                    "$tags": [
+                                                                        "EXPRESSION"
+                                                                    ],
+                                                                    "type": "FloatExpression",
+                                                                    "id": 58,
+                                                                    "srcValues": [
+                                                                        "@56",
+                                                                        24.0,
+                                                                        "@3211268"
+                                                                    ],
+                                                                    "animation": null
+                                                                },
+                                                                {
+                                                                    "$tags": [
+                                                                        "EXPRESSION"
+                                                                    ],
+                                                                    "type": "FloatExpression",
+                                                                    "id": 59,
+                                                                    "srcValues": [
+                                                                        "@57",
+                                                                        24.0,
+                                                                        "@3211268"
+                                                                    ],
+                                                                    "animation": null
+                                                                },
+                                                                {
+                                                                    "scaleX": [
+                                                                        "@58",
+                                                                        "@58"
+                                                                    ],
+                                                                    "scaleY": [
+                                                                        "@59",
+                                                                        "@59"
+                                                                    ],
+                                                                    "pivotX": [
+                                                                        "NaN",
+                                                                        "NaN"
+                                                                    ],
+                                                                    "pivotY": [
+                                                                        "NaN",
+                                                                        "NaN"
+                                                                    ],
+                                                                    "type": "MatrixScale"
+                                                                },
+                                                                {
+                                                                    "type": "ColorConstant",
+                                                                    "color": "0xfff6edff",
+                                                                    "colorId": 60
+                                                                },
+                                                                {
+                                                                    "type": "NamedVariable",
+                                                                    "varId": 60,
+                                                                    "varName": "USER:WearM3.onSurface",
+                                                                    "varType": "COLOR_TYPE"
+                                                                },
+                                                                {
+                                                                    "type": "COLOR_ALPHA",
+                                                                    "id": 61,
+                                                                    "colorId": 60
+                                                                },
+                                                                {
+                                                                    "$tags": [
+                                                                        "EXPRESSION"
+                                                                    ],
+                                                                    "type": "FloatExpression",
+                                                                    "id": 62,
+                                                                    "srcValues": [
+                                                                        "@61",
+                                                                        0.38,
+                                                                        "@3211267"
+                                                                    ],
+                                                                    "animation": null
+                                                                },
+                                                                {
+                                                                    "type": "COLOR_RED",
+                                                                    "id": 63,
+                                                                    "colorId": 60
+                                                                },
+                                                                {
+                                                                    "type": "COLOR_GREEN",
+                                                                    "id": 64,
+                                                                    "colorId": 60
+                                                                },
+                                                                {
+                                                                    "type": "COLOR_BLUE",
+                                                                    "id": 65,
+                                                                    "colorId": 60
+                                                                },
+                                                                {
+                                                                    "type": "ColorExpression",
+                                                                    "id": 66,
+                                                                    "mode": "ARGB",
+                                                                    "a": [
+                                                                        "@62",
+                                                                        "@62"
+                                                                    ],
+                                                                    "r": [
+                                                                        "@63",
+                                                                        "@63"
+                                                                    ],
+                                                                    "g": [
+                                                                        "@64",
+                                                                        "@64"
+                                                                    ],
+                                                                    "b": [
+                                                                        "@65",
+                                                                        "@65"
+                                                                    ]
+                                                                },
+                                                                {
+                                                                    "type": "PaintData",
+                                                                    "paintBundle": {
+                                                                        "type": "PaintBundle",
+                                                                        "operations": [
+                                                                            "{type=ColorFilterID, id=66, mode=SRC_IN}"
+                                                                        ]
+                                                                    }
+                                                                },
+                                                                {
                                                                     "type": "PathData",
-                                                                    "id": 73,
+                                                                    "id": 67,
                                                                     "path": [
                                                                         "@10",
                                                                         19.0,
@@ -622,7 +631,7 @@
                                                                 },
                                                                 {
                                                                     "type": "DrawPath",
-                                                                    "id": 73,
+                                                                    "id": 67,
                                                                     "start": 0.0,
                                                                     "end": 1.0
                                                                 },
@@ -756,20 +765,25 @@
                                             "list": [
                                                 {
                                                     "type": "TextData",
-                                                    "textId": 74,
+                                                    "textId": 68,
+                                                    "text": "Primary label"
+                                                },
+                                                {
+                                                    "type": "TextData",
+                                                    "textId": 69,
                                                     "text": "Primary label ("
                                                 },
                                                 {
                                                     "type": "IntegerConstant",
-                                                    "id": 75,
+                                                    "id": 70,
                                                     "value": 0
                                                 },
                                                 {
                                                     "type": "TextFromFloat",
-                                                    "textId": 76,
+                                                    "textId": 71,
                                                     "value": [
-                                                        "@75",
-                                                        "@75"
+                                                        "@70",
+                                                        "@70"
                                                     ],
                                                     "digitsBefore": 40,
                                                     "digitsAfter": 0,
@@ -777,25 +791,20 @@
                                                 },
                                                 {
                                                     "type": "TextMerge",
-                                                    "id": 77,
-                                                    "leftId": 74,
-                                                    "rightId": 76
+                                                    "id": 72,
+                                                    "leftId": 69,
+                                                    "rightId": 71
                                                 },
                                                 {
                                                     "type": "TextData",
-                                                    "textId": 78,
+                                                    "textId": 73,
                                                     "text": ")"
                                                 },
                                                 {
                                                     "type": "TextMerge",
-                                                    "id": 79,
-                                                    "leftId": 77,
-                                                    "rightId": 78
-                                                },
-                                                {
-                                                    "type": "TextData",
-                                                    "textId": 80,
-                                                    "text": "Primary label"
+                                                    "id": 74,
+                                                    "leftId": 72,
+                                                    "rightId": 73
                                                 },
                                                 {
                                                     "type": "IdListData",
@@ -809,37 +818,23 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "IntegerExpression",
-                                                    "id": 81,
-                                                    "mask": 0,
+                                                    "id": 75,
+                                                    "mask": 12,
                                                     "srcValues": [
-                                                        0
-                                                    ],
-                                                    "srcValuesMask": 0
-                                                },
-                                                {
-                                                    "$tags": [
-                                                        "EXPRESSION"
-                                                    ],
-                                                    "type": "IntegerExpression",
-                                                    "id": 82,
-                                                    "mask": 60,
-                                                    "srcValues": [
-                                                        1,
                                                         0,
-                                                        75,
-                                                        81,
-                                                        65538,
+                                                        1,
+                                                        70,
                                                         65558
                                                     ],
-                                                    "srcValuesMask": 60
+                                                    "srcValuesMask": 12
                                                 },
                                                 {
                                                     "type": "TextLookupInt",
-                                                    "textId": 83,
+                                                    "textId": 76,
                                                     "dataSetId": 2097194,
                                                     "indexId": [
-                                                        82.0,
-                                                        82.0
+                                                        75.0,
+                                                        75.0
                                                     ]
                                                 },
                                                 {
@@ -847,21 +842,8 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 84,
+                                                    "id": 77,
                                                     "srcValues": [
-                                                        "@33",
-                                                        14.0,
-                                                        "@3211268",
-                                                        "@27",
-                                                        "@3211268",
-                                                        1.0,
-                                                        "@3211266",
-                                                        0.5,
-                                                        "@3211270",
-                                                        14.0,
-                                                        "@3211267",
-                                                        13.0,
-                                                        "@3211265",
                                                         "@33",
                                                         14.0,
                                                         "@3211268",
@@ -872,8 +854,19 @@
                                                         0.0,
                                                         "@3211271",
                                                         10.0,
-                                                        "@3211267",
-                                                        "@3211265"
+                                                        "@33",
+                                                        14.0,
+                                                        "@3211268",
+                                                        "@27",
+                                                        "@3211268",
+                                                        1.0,
+                                                        "@3211266",
+                                                        0.5,
+                                                        "@3211270",
+                                                        14.0,
+                                                        13.0,
+                                                        "@3211289",
+                                                        "@3211289"
                                                     ],
                                                     "animation": null
                                                 },
@@ -882,7 +875,7 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 85,
+                                                    "id": 78,
                                                     "srcValues": [
                                                         "@33",
                                                         14.0,
@@ -899,7 +892,7 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 86,
+                                                    "id": 79,
                                                     "srcValues": [
                                                         "@33",
                                                         14.0,
@@ -914,12 +907,12 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 87,
+                                                    "id": 80,
                                                     "srcValues": [
-                                                        "@84",
-                                                        "@85",
+                                                        "@77",
+                                                        "@78",
                                                         1.03,
-                                                        "@86",
+                                                        "@79",
                                                         "@3211266",
                                                         "@3211290",
                                                         "@27",
@@ -929,22 +922,22 @@
                                                 },
                                                 {
                                                     "type": "TextData",
-                                                    "textId": 88,
+                                                    "textId": 81,
                                                     "text": "google:Roboto Flex"
                                                 },
                                                 {
                                                     "type": "TextData",
-                                                    "textId": 89,
+                                                    "textId": 82,
                                                     "text": "wght"
                                                 },
                                                 {
                                                     "type": "TextData",
-                                                    "textId": 90,
+                                                    "textId": 83,
                                                     "text": "wdth"
                                                 },
                                                 {
                                                     "type": "TextData",
-                                                    "textId": 91,
+                                                    "textId": 84,
                                                     "text": "pnum"
                                                 },
                                                 {
@@ -978,19 +971,19 @@
                                                     "paddingRight": 0.0,
                                                     "paddingTop": 0.0,
                                                     "paddingBottom": 0.0,
-                                                    "textId": 83,
+                                                    "textId": 76,
                                                     "flags": 0,
                                                     "color": [
                                                         -1.6777216E7,
                                                         -1.0
                                                     ],
                                                     "fontSize": [
-                                                        "@87",
+                                                        "@80",
                                                         36.0
                                                     ],
                                                     "fontStyle": 0,
                                                     "fontWeight": 500.0,
-                                                    "fontFamilyId": 88,
+                                                    "fontFamilyId": 81,
                                                     "textAlign": 5
                                                 }
                                             ],

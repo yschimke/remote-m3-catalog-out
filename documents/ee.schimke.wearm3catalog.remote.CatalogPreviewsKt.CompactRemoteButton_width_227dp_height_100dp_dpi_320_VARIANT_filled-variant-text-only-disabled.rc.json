@@ -6,7 +6,7 @@
         "contentDescription": "",
         "profiles": 512,
         "densityAtGeneration": 2.0,
-        "byteLength": 1891
+        "byteLength": 1684
     },
     "operations": [
         {
@@ -308,20 +308,25 @@
                                             "list": [
                                                 {
                                                     "type": "TextData",
-                                                    "textId": 69,
+                                                    "textId": 63,
+                                                    "text": "Primary label"
+                                                },
+                                                {
+                                                    "type": "TextData",
+                                                    "textId": 64,
                                                     "text": "Primary label ("
                                                 },
                                                 {
                                                     "type": "IntegerConstant",
-                                                    "id": 70,
+                                                    "id": 65,
                                                     "value": 0
                                                 },
                                                 {
                                                     "type": "TextFromFloat",
-                                                    "textId": 71,
+                                                    "textId": 66,
                                                     "value": [
-                                                        "@70",
-                                                        "@70"
+                                                        "@65",
+                                                        "@65"
                                                     ],
                                                     "digitsBefore": 40,
                                                     "digitsAfter": 0,
@@ -329,25 +334,20 @@
                                                 },
                                                 {
                                                     "type": "TextMerge",
-                                                    "id": 72,
-                                                    "leftId": 69,
-                                                    "rightId": 71
+                                                    "id": 67,
+                                                    "leftId": 64,
+                                                    "rightId": 66
                                                 },
                                                 {
                                                     "type": "TextData",
-                                                    "textId": 73,
+                                                    "textId": 68,
                                                     "text": ")"
                                                 },
                                                 {
                                                     "type": "TextMerge",
-                                                    "id": 74,
-                                                    "leftId": 72,
-                                                    "rightId": 73
-                                                },
-                                                {
-                                                    "type": "TextData",
-                                                    "textId": 75,
-                                                    "text": "Primary label"
+                                                    "id": 69,
+                                                    "leftId": 67,
+                                                    "rightId": 68
                                                 },
                                                 {
                                                     "type": "IdListData",
@@ -361,37 +361,23 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "IntegerExpression",
-                                                    "id": 76,
-                                                    "mask": 0,
+                                                    "id": 70,
+                                                    "mask": 12,
                                                     "srcValues": [
-                                                        0
-                                                    ],
-                                                    "srcValuesMask": 0
-                                                },
-                                                {
-                                                    "$tags": [
-                                                        "EXPRESSION"
-                                                    ],
-                                                    "type": "IntegerExpression",
-                                                    "id": 77,
-                                                    "mask": 60,
-                                                    "srcValues": [
-                                                        1,
                                                         0,
-                                                        70,
-                                                        76,
-                                                        65538,
+                                                        1,
+                                                        65,
                                                         65558
                                                     ],
-                                                    "srcValuesMask": 60
+                                                    "srcValuesMask": 12
                                                 },
                                                 {
                                                     "type": "TextLookupInt",
-                                                    "textId": 78,
+                                                    "textId": 71,
                                                     "dataSetId": 2097194,
                                                     "indexId": [
-                                                        77.0,
-                                                        77.0
+                                                        70.0,
+                                                        70.0
                                                     ]
                                                 },
                                                 {
@@ -399,9 +385,9 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 79,
+                                                    "id": 72,
                                                     "srcValues": [
-                                                        "@61",
+                                                        "@57",
                                                         0.38,
                                                         "@3211267"
                                                     ],
@@ -409,23 +395,23 @@
                                                 },
                                                 {
                                                     "type": "ColorExpression",
-                                                    "id": 80,
+                                                    "id": 73,
                                                     "mode": "ARGB",
                                                     "a": [
-                                                        "@79",
-                                                        "@79"
+                                                        "@72",
+                                                        "@72"
                                                     ],
                                                     "r": [
-                                                        "@63",
-                                                        "@63"
+                                                        "@59",
+                                                        "@59"
                                                     ],
                                                     "g": [
-                                                        "@64",
-                                                        "@64"
+                                                        "@60",
+                                                        "@60"
                                                     ],
                                                     "b": [
-                                                        "@65",
-                                                        "@65"
+                                                        "@61",
+                                                        "@61"
                                                     ]
                                                 },
                                                 {
@@ -433,21 +419,8 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 81,
+                                                    "id": 74,
                                                     "srcValues": [
-                                                        "@33",
-                                                        14.0,
-                                                        "@3211268",
-                                                        "@27",
-                                                        "@3211268",
-                                                        1.0,
-                                                        "@3211266",
-                                                        0.5,
-                                                        "@3211270",
-                                                        14.0,
-                                                        "@3211267",
-                                                        13.0,
-                                                        "@3211265",
                                                         "@33",
                                                         14.0,
                                                         "@3211268",
@@ -458,8 +431,19 @@
                                                         0.0,
                                                         "@3211271",
                                                         10.0,
-                                                        "@3211267",
-                                                        "@3211265"
+                                                        "@33",
+                                                        14.0,
+                                                        "@3211268",
+                                                        "@27",
+                                                        "@3211268",
+                                                        1.0,
+                                                        "@3211266",
+                                                        0.5,
+                                                        "@3211270",
+                                                        14.0,
+                                                        13.0,
+                                                        "@3211289",
+                                                        "@3211289"
                                                     ],
                                                     "animation": null
                                                 },
@@ -468,7 +452,7 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 82,
+                                                    "id": 75,
                                                     "srcValues": [
                                                         "@33",
                                                         14.0,
@@ -485,7 +469,7 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 83,
+                                                    "id": 76,
                                                     "srcValues": [
                                                         "@33",
                                                         14.0,
@@ -500,12 +484,12 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 84,
+                                                    "id": 77,
                                                     "srcValues": [
-                                                        "@81",
-                                                        "@82",
+                                                        "@74",
+                                                        "@75",
                                                         1.03,
-                                                        "@83",
+                                                        "@76",
                                                         "@3211266",
                                                         "@3211290",
                                                         "@27",
@@ -515,22 +499,22 @@
                                                 },
                                                 {
                                                     "type": "TextData",
-                                                    "textId": 85,
+                                                    "textId": 78,
                                                     "text": "google:Roboto Flex"
                                                 },
                                                 {
                                                     "type": "TextData",
-                                                    "textId": 86,
+                                                    "textId": 79,
                                                     "text": "wght"
                                                 },
                                                 {
                                                     "type": "TextData",
-                                                    "textId": 87,
+                                                    "textId": 80,
                                                     "text": "wdth"
                                                 },
                                                 {
                                                     "type": "TextData",
-                                                    "textId": 88,
+                                                    "textId": 81,
                                                     "text": "pnum"
                                                 },
                                                 {
@@ -564,19 +548,19 @@
                                                     "paddingRight": 0.0,
                                                     "paddingTop": 0.0,
                                                     "paddingBottom": 0.0,
-                                                    "textId": 78,
+                                                    "textId": 71,
                                                     "flags": 0,
                                                     "color": [
                                                         -1.6777216E7,
                                                         -1.0
                                                     ],
                                                     "fontSize": [
-                                                        "@84",
+                                                        "@77",
                                                         36.0
                                                     ],
                                                     "fontStyle": 0,
                                                     "fontWeight": 500.0,
-                                                    "fontFamilyId": 85,
+                                                    "fontFamilyId": 78,
                                                     "textAlign": 3
                                                 }
                                             ],

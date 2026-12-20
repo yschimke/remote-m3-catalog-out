@@ -6,7 +6,7 @@
         "contentDescription": "",
         "profiles": 512,
         "densityAtGeneration": 2.0,
-        "byteLength": 1517
+        "byteLength": 1464
     },
     "operations": [
         {
@@ -61,13 +61,12 @@
                             ],
                             "type": "IntegerExpression",
                             "id": 44,
-                            "mask": 5,
+                            "mask": 3,
                             "srcValues": [
                                 43,
-                                1,
-                                65537
+                                65553
                             ],
-                            "srcValuesMask": 5
+                            "srcValuesMask": 3
                         },
                         {
                             "$tags": [
@@ -140,11 +139,16 @@
                                 {
                                     "type": "TextData",
                                     "textId": 57,
+                                    "text": "Primary label"
+                                },
+                                {
+                                    "type": "TextData",
+                                    "textId": 58,
                                     "text": "Primary label ("
                                 },
                                 {
                                     "type": "TextFromFloat",
-                                    "textId": 58,
+                                    "textId": 59,
                                     "value": [
                                         "@43",
                                         "@43"
@@ -155,25 +159,20 @@
                                 },
                                 {
                                     "type": "TextMerge",
-                                    "id": 59,
-                                    "leftId": 57,
-                                    "rightId": 58
+                                    "id": 60,
+                                    "leftId": 58,
+                                    "rightId": 59
                                 },
                                 {
                                     "type": "TextData",
-                                    "textId": 60,
+                                    "textId": 61,
                                     "text": ")"
                                 },
                                 {
                                     "type": "TextMerge",
-                                    "id": 61,
-                                    "leftId": 59,
-                                    "rightId": 60
-                                },
-                                {
-                                    "type": "TextData",
-                                    "textId": 62,
-                                    "text": "Primary label"
+                                    "id": 62,
+                                    "leftId": 60,
+                                    "rightId": 61
                                 },
                                 {
                                     "type": "IdListData",
@@ -188,42 +187,61 @@
                                     ],
                                     "type": "IntegerExpression",
                                     "id": 63,
-                                    "mask": 0,
+                                    "mask": 12,
                                     "srcValues": [
-                                        0
-                                    ],
-                                    "srcValuesMask": 0
-                                },
-                                {
-                                    "$tags": [
-                                        "EXPRESSION"
-                                    ],
-                                    "type": "IntegerExpression",
-                                    "id": 64,
-                                    "mask": 60,
-                                    "srcValues": [
-                                        1,
                                         0,
+                                        1,
                                         43,
-                                        63,
-                                        65538,
                                         65558
                                     ],
-                                    "srcValuesMask": 60
+                                    "srcValuesMask": 12
                                 },
                                 {
                                     "type": "TextLookupInt",
-                                    "textId": 65,
+                                    "textId": 64,
                                     "dataSetId": 2097194,
                                     "indexId": [
-                                        64.0,
-                                        64.0
+                                        63.0,
+                                        63.0
                                     ]
                                 },
                                 {
                                     "type": "ColorConstant",
                                     "color": "0xff210f48",
-                                    "colorId": 66
+                                    "colorId": 65
+                                },
+                                {
+                                    "$tags": [
+                                        "EXPRESSION"
+                                    ],
+                                    "type": "FloatExpression",
+                                    "id": 66,
+                                    "srcValues": [
+                                        "@33",
+                                        14.0,
+                                        "@3211268",
+                                        "@27",
+                                        "@3211268",
+                                        1.5,
+                                        "@3211266",
+                                        0.0,
+                                        "@3211271",
+                                        9.0,
+                                        "@33",
+                                        14.0,
+                                        "@3211268",
+                                        "@27",
+                                        "@3211268",
+                                        1.0,
+                                        "@3211266",
+                                        0.5,
+                                        "@3211270",
+                                        15.0,
+                                        15.0,
+                                        "@3211289",
+                                        "@3211289"
+                                    ],
+                                    "animation": null
                                 },
                                 {
                                     "$tags": [
@@ -237,26 +255,8 @@
                                         "@3211268",
                                         "@27",
                                         "@3211268",
-                                        1.0,
-                                        "@3211266",
-                                        0.5,
-                                        "@3211270",
                                         15.0,
-                                        "@3211267",
-                                        15.0,
-                                        "@3211265",
-                                        "@33",
-                                        14.0,
-                                        "@3211268",
-                                        "@27",
-                                        "@3211268",
-                                        1.5,
-                                        "@3211266",
-                                        0.0,
-                                        "@3211271",
-                                        9.0,
-                                        "@3211267",
-                                        "@3211265"
+                                        "@3211267"
                                     ],
                                     "animation": null
                                 },
@@ -271,9 +271,7 @@
                                         14.0,
                                         "@3211268",
                                         "@27",
-                                        "@3211268",
-                                        15.0,
-                                        "@3211267"
+                                        "@3211268"
                                     ],
                                     "animation": null
                                 },
@@ -284,25 +282,10 @@
                                     "type": "FloatExpression",
                                     "id": 69,
                                     "srcValues": [
-                                        "@33",
-                                        14.0,
-                                        "@3211268",
-                                        "@27",
-                                        "@3211268"
-                                    ],
-                                    "animation": null
-                                },
-                                {
-                                    "$tags": [
-                                        "EXPRESSION"
-                                    ],
-                                    "type": "FloatExpression",
-                                    "id": 70,
-                                    "srcValues": [
+                                        "@66",
                                         "@67",
-                                        "@68",
                                         1.03,
-                                        "@69",
+                                        "@68",
                                         "@3211266",
                                         "@3211290",
                                         "@27",
@@ -312,22 +295,22 @@
                                 },
                                 {
                                     "type": "TextData",
-                                    "textId": 71,
+                                    "textId": 70,
                                     "text": "google:Roboto Flex"
                                 },
                                 {
                                     "type": "TextData",
-                                    "textId": 72,
+                                    "textId": 71,
                                     "text": "wdth"
                                 },
                                 {
                                     "type": "TextData",
-                                    "textId": 73,
+                                    "textId": 72,
                                     "text": "wght"
                                 },
                                 {
                                     "type": "TextData",
-                                    "textId": 74,
+                                    "textId": 73,
                                     "text": "pnum"
                                 },
                                 {
@@ -462,19 +445,19 @@
                                     "paddingRight": 0.0,
                                     "paddingTop": 0.0,
                                     "paddingBottom": 0.0,
-                                    "textId": 65,
+                                    "textId": 64,
                                     "flags": 0,
                                     "color": [
                                         -1.6777216E7,
                                         -1.0
                                     ],
                                     "fontSize": [
-                                        "@70",
+                                        "@69",
                                         36.0
                                     ],
                                     "fontStyle": 0,
                                     "fontWeight": 500.0,
-                                    "fontFamilyId": 71,
+                                    "fontFamilyId": 70,
                                     "textAlign": 5
                                 }
                             ],
